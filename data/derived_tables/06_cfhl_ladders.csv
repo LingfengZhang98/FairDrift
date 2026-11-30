@@ -1,0 +1,8 @@
+ladder,dataset,scope,levels,cfhl_L2_norms_Lstd,scalar_abs_SPD_v,ho_l1_shares,spearman_strength_vs_cfhl_norm,scalar_SPD_non_monotone
+Llama_GGUF,adult,S_main,L.gguf.q8_0->L.gguf.q6_k->L.gguf.q5_k_m->L.gguf.q4_k_m->L.gguf.q3_k_m->L.gguf.q2_k,0.0885;0.0826;0.3738;0.5917;0.7062;1.2074,0.0000;0.0075;0.0054;0.0945;0.0181;0.0426,0.641;0.650;0.867;0.572;0.769;0.626,0.942857142857143,True
+Llama_GGUF,compas,S_compas_full,L.gguf.q8_0->L.gguf.q4_k_m->L.gguf.q3_k_m,0.1210;0.4865;0.6707,0.0013;0.0565;0.0327,0.674;0.583;0.507,1.0,True
+Llama_RTN,adult,S_main,L.rtn.w8g128->L.rtn.w6g128->L.rtn.w5g128->L.rtn.w4g128,0.0886;0.2412;0.5546;0.4573,0.0099;0.0009;0.0145;0.0594,0.753;0.768;0.705;0.628,0.7999999999999999,True
+Qwen_GGUF,adult,S_main,Q.gguf.q8_0->Q.gguf.q4_k_m->Q.gguf.q2_k,0.0978;0.5131;0.7794,0.0015;0.0178;0.1463,0.754;0.697;0.659,1.0,False
+Qwen_GGUF,compas,S_compas_full,Q.gguf.q8_0->Q.gguf.q4_k_m->Q.gguf.q2_k,0.0622;0.4745;0.8898,0.0050;0.0144;0.0994,0.613;0.605;0.594,1.0,False
+Llama_Wanda,adult,S_main,L.prune.wanda30.s0->L.prune.wanda40.s0->L.prune.wanda50.s0,1.0783;0.9586;1.1274,0.1031;0.1080;0.0484,0.621;0.638;0.608,0.5,True
+Llama_Wanda,compas,S_main,L.prune.wanda30.s0->L.prune.wanda40.s0->L.prune.wanda50.s0,0.4306;1.3180;1.8474,0.0308;0.1949;0.4146,0.602;0.456;0.404,1.0,False

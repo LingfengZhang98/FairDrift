@@ -1,0 +1,5 @@
+mode,scale,accepted_units,total_tests,regressions,improvements,units_with_regression,units_with_improvement
+frozen_r1_316_d,v,69,320,21,67,14,31
+frozen_r1_316_d,d,69,316,16,13,14,10
+tier0_complete_320_d,v,69,320,21,67,14,31
+tier0_complete_320_d,d,69,320,16,14,14,11

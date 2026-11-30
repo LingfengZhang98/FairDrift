@@ -1,0 +1,23 @@
+raw_label,term,route,order,delta,abs_delta,significant_maxt,overall_rank
+IOISA:age+race,age x race,Direct,2,0.062962,0.062962,True,1
+AFREE:decile_score,decile_score,Proxy,1,-0.053393,0.053393,True,2
+AFREE:decile_score*c_charge_degree,decile_score x c_charge_degree,Proxy,2,-0.0476,0.0476,True,3
+AFREE:decile_score*priors_count,decile_score x priors_count,Proxy,2,-0.044379,0.044379,True,4
+IOISA:race,race,Direct,1,0.033826,0.033826,True,5
+IOISA:sex+age,sex x age,Direct,2,0.03308,0.03308,True,6
+IOISA:sex+age+race,sex x age x race,Direct,3,-0.031055,0.031055,True,7
+IOISA:sex,sex,Direct,1,0.030255,0.030255,False,8
+MIXED:sex*priors_count,sex x priors_count,Joint,2,-0.028379,0.028379,False,9
+MIXED:race*priors_count,race x priors_count,Joint,2,-0.026216,0.026216,True,10
+AFREE:priors_count,priors_count,Proxy,1,0.02531,0.02531,False,11
+AFREE:priors_count*c_charge_degree,priors_count x c_charge_degree,Proxy,2,0.023237,0.023237,False,12
+MIXED:age*priors_count,age x priors_count,Joint,2,-0.022009,0.022009,True,13
+MIXED:sex*decile_score,sex x decile_score,Joint,2,0.019952,0.019952,False,14
+IOISA:age,age,Direct,1,-0.017386,0.017386,True,15
+AFREE:c_charge_degree,c_charge_degree,Proxy,1,0.008476,0.008476,False,16
+MIXED:race*c_charge_degree,race x c_charge_degree,Joint,2,-0.004682,0.004682,False,17
+IOISA:sex+race,sex x race,Direct,2,-0.003733,0.003733,False,18
+MIXED:age*decile_score,age x decile_score,Joint,2,0.00344,0.00344,False,19
+MIXED:race*decile_score,race x decile_score,Joint,2,0.002653,0.002653,False,20
+MIXED:sex*c_charge_degree,sex x c_charge_degree,Joint,2,0.00228,0.00228,False,21
+MIXED:age*c_charge_degree,age x c_charge_degree,Joint,2,0.000661,0.000661,False,22

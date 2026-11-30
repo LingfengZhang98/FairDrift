@@ -1,0 +1,7 @@
+scale,holm_mode,total_tests,t1_regressions,t2_regressions,both_regressions,t1_only_regressions,t2_emergent_regressions,new30_emergent_tests,new30_emergent_units,test_level_cohen_kappa
+v,44unit_dataset_metric_holm,217,21,18,13,8,5,3,2,0.634
+v,per_unit_5metric_holm,217,21,21,14,7,7,3,2,0.631
+v,unadjusted_ci_0.01_empNF,217,21,23,14,7,9,4,3,0.5954
+d,44unit_dataset_metric_holm,217,16,17,8,8,9,5,5,0.4425
+d,per_unit_5metric_holm,217,16,21,8,8,13,5,5,0.3806
+d,unadjusted_ci_0.01_empNF,217,16,24,8,8,16,6,6,0.3418

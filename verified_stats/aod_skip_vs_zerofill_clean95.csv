@@ -1,0 +1,10 @@
+dataset,value_function,n_pairs,n_nonzero_empty_leak,median_empty_leak,max_empty_leak,median_abs_delta_diff,max_abs_delta_diff,delta_sign_flips,median_D_cosine_skip_vs_zf
+adult,v,46,45,0.00966,0.190688,0.027798,0.237266,14,0.6069
+adult,d,46,0,0.0,0.0,0.037367,0.27,14,0.6103
+adult,L,46,26,0.09375,4.5625,0.066424,0.975543,8,0.8424
+compas,v,39,5,0.0,0.45745,0.0,0.138158,0,1.0
+compas,d,39,2,0.0,0.5,0.0,0.094286,2,1.0
+compas,L,39,33,0.375,3.720548,0.132741,2.679451,6,0.6314
+acs,v,7,0,0.0,0.0,0.0,0.0,0,1.0
+acs,d,7,0,0.0,0.0,0.0,0.0,0,1.0
+acs,L,7,0,0.0,0.0,0.0,0.0,0,1.0

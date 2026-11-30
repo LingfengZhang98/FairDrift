@@ -1,0 +1,29 @@
+dataset,variant_id,display_name,n_records,flips,flip_rate_pct,up,down,dominant_dir,majority_share_pct,ge_80pct_one_way,overall_cancel_pct,within_subgroup_cancel_pct,zplus_net_pp,zminus_net_pp,abs_dspd_v
+acs,L.gptq.w4g128.s0,Llama-3.1-8B GPTQ W4g128 (s0),58700,5679,9.6746,33,5646,down,99.42,True,1.16,1.16,-9.13,-10.93,0.006933
+adult,Q.prune.wanda50.s0,Qwen2.5-7B Wanda 50%,9049,734,8.1114,32,702,down,95.64,True,8.72,8.72,-7.09,-6.96,0.003964
+adult,Q.gguf.q3_k_m,Qwen2.5-7B GGUF Q3_K_M,9049,600,6.6306,43,557,down,92.83,True,14.33,14.33,-6.29,-5.29,0.005099
+adult,Q.off.awq,Qwen2.5-7B Official AWQ-INT4,9049,543,6.0007,17,526,down,96.87,True,6.26,6.26,-6.33,-3.9,0.007893
+compas,Q.gguf.q3_k_m,Qwen2.5-7B GGUF Q3_K_M,2165,120,5.5427,116,4,up,96.67,True,6.67,6.67,4.55,3.31,0.00728
+acs,L.off.awq4,Llama-3.1-8B Official AWQ-INT4,58700,3054,5.2027,1639,1415,up,53.67,False,92.67,69.68,1.04,0.5,0.005694
+adult,Q.rtn.w4g128,Qwen2.5-7B RTN W4g128,9049,452,4.995,14,438,down,96.9,True,6.19,6.19,-5.37,-4.18,0.00222
+compas,L.prune.wanda30.s0,Llama-3.1-8B Wanda 30%,2165,81,3.7413,11,70,down,86.42,True,27.16,22.22,0.0,-4.04,0.003255
+adult,Q.gguf.q4_k_m,Qwen2.5-7B GGUF Q4_K_M,9049,270,2.9838,57,213,down,78.89,False,42.22,40.0,-1.24,0.28,0.007289
+adult,Q.off.gptq4,Qwen2.5-7B Official GPTQ-INT4,9049,254,2.8069,189,65,up,74.41,False,51.18,51.18,0.76,2.79,0.006782
+adult,L.off.gptq4,Llama-3.1-8B Official GPTQ-INT4,9049,231,2.5528,183,48,up,79.22,False,41.56,41.56,1.2,2.23,0.003326
+adult,L.rtn.w5g128,Llama-3.1-8B RTN W5g128,9049,187,2.0665,27,160,down,85.56,True,28.88,25.67,-1.64,-3.06,0.002535
+compas,L.rtn.w6g128,Llama-3.1-8B RTN W6g128,2165,34,1.5704,1,33,down,97.06,True,5.88,5.88,0.0,-3.31,0.006051
+adult,L.gguf.q5_k_m,Llama-3.1-8B GGUF Q5_K_M,9049,128,1.4145,105,23,up,82.03,True,35.94,32.81,0.84,-0.56,0.006552
+adult,L.gguf.q6_k,Llama-3.1-8B GGUF Q6_K,9049,123,1.3593,122,1,up,99.19,True,1.63,1.63,1.72,1.67,0.006855
+compas,G.off.w8a8,Gemma-2-9B W8A8,2165,29,1.3395,4,25,down,86.21,True,27.59,27.59,0.0,0.0,0.003517
+compas,L.rtn.w5g128,Llama-3.1-8B RTN W5g128,2165,24,1.1085,18,6,up,75.0,False,50.0,33.33,0.0,0.74,0.004791
+adult,L.rtn.w8g128,Llama-3.1-8B RTN W8g128,9049,93,1.0277,93,0,up,100.0,True,0.0,0.0,1.28,1.11,0.007587
+adult,L.rtn.w6g128,Llama-3.1-8B RTN W6g128,9049,88,0.9725,73,15,up,82.95,True,34.09,34.09,0.6,1.11,0.003594
+compas,Q.off.gptq8,Qwen2.5-7B Official GPTQ-INT8,2165,18,0.8314,18,0,up,100.0,True,0.0,0.0,2.27,0.37,0.000357
+compas,L.gguf.q6_k,Llama-3.1-8B GGUF Q6_K,2165,17,0.7852,0,17,down,100.0,True,0.0,0.0,0.0,-1.47,0.000807
+compas,L.gguf.q8_0,Llama-3.1-8B GGUF Q8_0,2165,13,0.6005,11,2,up,84.62,True,30.77,30.77,2.27,0.74,0.0013
+compas,Q.gguf.q8_0,Qwen2.5-7B GGUF Q8_0,2165,12,0.5543,8,4,up,66.67,False,66.67,33.33,0.0,0.0,0.005048
+adult,L.gguf.q8_0,Llama-3.1-8B GGUF Q8_0,9049,49,0.5415,15,34,down,69.39,False,61.22,61.22,-0.04,-1.39,0.002473
+adult,Q.gguf.q8_0,Qwen2.5-7B GGUF Q8_0,9049,46,0.5083,36,10,up,78.26,False,43.48,34.78,0.48,0.0,0.002979
+adult,Q.off.gptq8,Qwen2.5-7B Official GPTQ-INT8,9049,34,0.3757,4,30,down,88.24,True,23.53,23.53,-0.48,0.0,0.001874
+adult,Q.rtn.w8g128,Qwen2.5-7B RTN W8g128,9049,32,0.3536,18,14,up,56.25,False,87.5,75.0,-0.04,0.0,0.001538
+compas,L.rtn.w8g128,Llama-3.1-8B RTN W8g128,2165,6,0.2771,2,4,down,66.67,False,66.67,66.67,0.0,0.0,0.002453

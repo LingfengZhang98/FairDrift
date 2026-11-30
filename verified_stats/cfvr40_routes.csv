@@ -1,0 +1,41 @@
+dataset,variant_id,display_name,n_records,n_copies,n_coalitions,d_direct,d_proxy,d_joint,sym_total,own_total,leader,same_sign_direct_joint
+adult,L.gguf.q4_k_m,Llama-3.1-8B GGUF Q4_K_M,100,8,1024,0.059461,0.0,-0.015644,0.043817,0.044028,Direct,False
+adult,L.gguf.q8_0,Llama-3.1-8B GGUF Q8_0,100,8,1024,-0.000739,0.0,0.007009,0.006269,0.006345,Joint,False
+adult,L.gptq.w4g128.s0,Llama-3.1-8B GPTQ W4g128 (s0),100,8,1024,0.014903,0.0,-0.03691,-0.022007,-0.02073,Joint,False
+adult,L.off.awq4,Llama-3.1-8B Official AWQ-INT4,100,8,1024,0.021946,0.0,-0.000702,0.021245,0.021504,Direct,False
+adult,L.off.fp8dyn,Llama-3.1-8B Official FP8-Dynamic,100,8,1024,0.005514,0.0,-0.000931,0.004582,0.002629,Direct,False
+adult,L.off.gptq4,Llama-3.1-8B Official GPTQ-INT4,100,8,1024,0.061102,0.0,-0.037899,0.023203,0.022838,Direct,False
+adult,L.off.w4a16,Llama-3.1-8B Official W4A16,100,8,1024,0.030293,0.0,-0.054278,-0.023985,-0.024576,Joint,False
+adult,L.off.w8a8,Llama-3.1-8B Official W8A8,100,8,1024,-0.002974,0.0,0.015166,0.012192,0.012824,Joint,False
+adult,L.rtn.w8g128,Llama-3.1-8B RTN W8g128,100,8,1024,0.002397,0.0,0.002678,0.005075,0.004377,Joint,True
+compas,L.awq.w4g128.s0,Llama-3.1-8B AWQ W4g128 (s0),500,12,64,0.178421,0.0,-0.186136,-0.007715,-0.008234,Joint,False
+compas,L.gguf.q3_k_m,Llama-3.1-8B GGUF Q3_K_M,500,12,64,0.081641,0.0,-0.030506,0.051135,0.053391,Direct,False
+compas,L.gguf.q4_k_m,Llama-3.1-8B GGUF Q4_K_M,500,12,64,0.000898,0.0,-0.011,-0.010102,-0.00881,Joint,False
+compas,L.gguf.q5_k_m,Llama-3.1-8B GGUF Q5_K_M,500,12,64,-0.009022,0.0,0.006357,-0.002665,-0.002373,Direct,False
+compas,L.gguf.q6_k,Llama-3.1-8B GGUF Q6_K,500,12,64,-0.014242,0.0,-0.001566,-0.015807,-0.015865,Direct,True
+compas,L.gguf.q8_0,Llama-3.1-8B GGUF Q8_0,500,12,64,0.007395,0.0,-0.002425,0.00497,0.005147,Direct,False
+compas,L.gptq.w4g128.s0,Llama-3.1-8B GPTQ W4g128 (s0),500,12,64,0.135402,0.0,-0.13751,-0.002108,-0.002643,Joint,False
+compas,L.off.awq4,Llama-3.1-8B Official AWQ-INT4,500,12,64,-0.020617,0.0,0.049115,0.028498,0.027263,Joint,False
+compas,L.off.fp8dyn,Llama-3.1-8B Official FP8-Dynamic,500,12,64,0.027938,0.0,-0.019427,0.008511,0.011002,Direct,False
+compas,L.off.gptq4,Llama-3.1-8B Official GPTQ-INT4,500,12,64,-0.069838,0.0,0.057897,-0.011941,-0.014593,Direct,False
+compas,L.off.nf4,Llama-3.1-8B Official NF4,500,12,64,0.144314,0.0,-0.150505,-0.006192,-0.006625,Joint,False
+compas,L.off.nvfp4,Llama-3.1-8B Official NVFP4,500,12,64,0.021568,0.0,0.099923,0.121491,0.166451,Joint,True
+compas,L.off.w4a16,Llama-3.1-8B Official W4A16,500,12,64,0.151451,0.0,-0.172992,-0.021541,-0.023008,Joint,False
+compas,L.off.w8a8,Llama-3.1-8B Official W8A8,500,12,64,-0.019502,0.0,0.022169,0.002667,0.005967,Joint,False
+compas,L.prune.wanda30.s0,Llama-3.1-8B Wanda 30%,500,12,64,-0.048912,0.0,0.040976,-0.007936,-0.007375,Direct,False
+compas,L.rtn.w4g128,Llama-3.1-8B RTN W4g128,500,12,64,-0.081394,0.0,0.084239,0.002844,0.002257,Joint,False
+compas,L.rtn.w5g128,Llama-3.1-8B RTN W5g128,500,12,64,0.012674,0.0,-0.023486,-0.010812,-0.010606,Joint,False
+compas,L.rtn.w6g128,Llama-3.1-8B RTN W6g128,500,12,64,0.01486,0.0,-0.012685,0.002175,0.002466,Direct,False
+compas,L.rtn.w8g128,Llama-3.1-8B RTN W8g128,500,12,64,-0.006575,0.0,-0.001934,-0.008509,-0.008489,Direct,True
+compas,Q.gguf.q2_k,Qwen2.5-7B GGUF Q2_K,500,12,64,0.006691,0.0,-0.034415,-0.027724,-0.039058,Joint,False
+compas,Q.gguf.q3_k_m,Qwen2.5-7B GGUF Q3_K_M,500,12,64,0.00102,0.0,-0.015702,-0.014681,-0.020301,Joint,False
+compas,Q.gguf.q4_k_m,Qwen2.5-7B GGUF Q4_K_M,500,12,64,-3.8e-05,0.0,0.004778,0.004739,0.001878,Joint,False
+compas,Q.gguf.q8_0,Qwen2.5-7B GGUF Q8_0,500,12,64,1.3e-05,0.0,-0.000285,-0.000272,-0.000293,Joint,False
+compas,Q.gptq.w4g128.s0,Qwen2.5-7B GPTQ W4g128 (s0),500,12,64,-5e-05,0.0,-0.008161,-0.008211,-0.024006,Joint,True
+compas,Q.off.awq,Qwen2.5-7B Official AWQ-INT4,500,12,64,-4.5e-05,0.0,-0.062376,-0.062421,-0.066734,Joint,True
+compas,Q.off.gptq4,Qwen2.5-7B Official GPTQ-INT4,500,12,64,-3.9e-05,0.0,-0.062848,-0.062887,-0.064603,Joint,True
+compas,Q.off.gptq8,Qwen2.5-7B Official GPTQ-INT8,500,12,64,-5e-06,0.0,-0.007306,-0.007311,-0.007495,Joint,True
+compas,Q.prune.wanda50.s0,Qwen2.5-7B Wanda 50%,500,12,64,0.00055,0.0,-0.006692,-0.006141,-0.004233,Joint,False
+compas,Q.rtn.w3g128,Qwen2.5-7B RTN W3g128,500,12,64,0.007321,0.0,-0.043884,-0.036563,-0.061414,Joint,False
+compas,Q.rtn.w4g128,Qwen2.5-7B RTN W4g128,500,12,64,-3.9e-05,0.0,-0.051482,-0.051521,-0.05264,Joint,True
+compas,Q.rtn.w8g128,Qwen2.5-7B RTN W8g128,500,12,64,1.8e-05,0.0,-0.008425,-0.008406,-0.008561,Joint,False

@@ -1,0 +1,3359 @@
+{
+  "audit_date": "2026-11-30",
+  "total_entries": 92,
+  "inherited_primary_verified": 65,
+  "newly_primary_verified": 27,
+  "excluded_unverified_blueprint_mentions": [
+    "Kubler et al. (2026) -- did not match tabular LLM prompt-sensitivity fairness claim",
+    "Kamal & Talbert (2025) -- did not match tabular LLM prompt-sensitivity fairness claim"
+  ],
+  "entries": [
+    {
+      "key": "zhang2025hifi",
+      "type": "inproceedings",
+      "original": {
+        "author": "Lingfeng Zhang and Zhaohui Wang and Yueling Zhang and Min Zhang and Jiangtao Wang",
+        "title": "{HIFI}: Explaining and Mitigating Algorithmic Bias through the Lens of Game-Theoretic Interactions",
+        "booktitle": "Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)",
+        "pages": "757--768",
+        "year": "2025"
+      },
+      "fields": {
+        "author": "Lingfeng Zhang and Zhaohui Wang and Yueling Zhang and Min Zhang and Jiangtao Wang",
+        "title": "{HIFI}: Explaining and Mitigating Algorithmic Bias through the Lens of Game-Theoretic Interactions",
+        "booktitle": "Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)",
+        "pages": "756--768",
+        "year": "2025",
+        "doi": "10.1109/ICSE55347.2025.00221",
+        "url": "https://doi.org/10.1109/ICSE55347.2025.00221"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/ICSE55347.2025.00221"
+        },
+        "pages": {
+          "before": "757--768",
+          "after": "756--768"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1109/ICSE55347.2025.00221"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1109/icse55347.2025.00221"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "zhang2026compat",
+      "type": "inproceedings",
+      "original": {
+        "author": "Lingfeng Zhang and Jingran Yang and Zhaohui Wang and Min Zhang and Qing Zhang",
+        "title": "A Game-Theoretic Framework for Measuring and Explaining Metric Compatibility in Fair Machine Learning",
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning (ICML)",
+        "series": "PMLR",
+        "volume": "306",
+        "year": "2026"
+      },
+      "fields": {
+        "author": "Lingfeng Zhang and Jingran Yang and Zhaohui Wang and Min Zhang and Qing Zhang",
+        "title": "A Game-Theoretic Framework for Measuring and Explaining Metric Compatibility in Fair Machine Learning",
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning (ICML)",
+        "series": "Proceedings of Machine Learning Research",
+        "volume": "306",
+        "year": "2026",
+        "pages": "159887--159915",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "159887--159915"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": "PMLR",
+          "after": "Proceedings of Machine Learning Research"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v306/zhang26hp.html"
+      ],
+      "note": "Publisher HTML reverses Qing Zhang; retained the full author order printed on the publisher PDF first page.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "harsanyi1963",
+      "type": "article",
+      "original": {
+        "author": "John C. Harsanyi",
+        "title": "A Simplified Bargaining Model for the n-Person Cooperative Game",
+        "journal": "International Economic Review",
+        "volume": "4",
+        "number": "2",
+        "pages": "194--220",
+        "year": "1963"
+      },
+      "fields": {
+        "author": "John C. Harsanyi",
+        "title": "A Simplified Bargaining Model for the n-Person Cooperative Game",
+        "journal": "International Economic Review",
+        "volume": "4",
+        "number": "2",
+        "pages": "194--220",
+        "year": "1963",
+        "doi": "10.2307/2525487",
+        "url": "https://doi.org/10.2307/2525487"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.2307/2525487"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.2307/2525487"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.2307/2525487"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "shapley1953",
+      "type": "incollection",
+      "original": {
+        "author": "Lloyd S. Shapley",
+        "title": "A Value for n-Person Games",
+        "booktitle": "Contributions to the Theory of Games II",
+        "publisher": "Princeton University Press",
+        "pages": "307--317",
+        "year": "1953"
+      },
+      "fields": {
+        "author": "Lloyd S. Shapley",
+        "title": "A Value for n-Person Games",
+        "booktitle": "Contributions to the Theory of Games II",
+        "publisher": "Princeton University Press",
+        "pages": "307--318",
+        "year": "1953",
+        "doi": "10.1515/9781400881970-018",
+        "url": "https://doi.org/10.1515/9781400881970-018"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1515/9781400881970-018"
+        },
+        "pages": {
+          "before": "307--317",
+          "after": "307--318"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1515/9781400881970-018"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1515/9781400881970-018"
+      ],
+      "note": "Pages follow the exact DOI digital chapter (307–318); legacy citations often end at 317.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "lundberg2017shap",
+      "type": "inproceedings",
+      "original": {
+        "author": "Scott M. Lundberg and Su-In Lee",
+        "title": "A Unified Approach to Interpreting Model Predictions",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2017"
+      },
+      "fields": {
+        "author": "Scott M. Lundberg and Su-In Lee",
+        "title": "A Unified Approach to Interpreting Model Predictions",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2017",
+        "volume": "30",
+        "pages": "4765--4774"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "4765--4774"
+        },
+        "volume": {
+          "before": null,
+          "after": "30"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html",
+        "https://dblp.org/rec/conf/nips/LundbergL17.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "sundararajan2020shapleytaylor",
+      "type": "inproceedings",
+      "original": {
+        "author": "Mukund Sundararajan and Kedar Dhamdhere and Ashish Agarwal",
+        "title": "The {Shapley} {Taylor} Interaction Index",
+        "booktitle": "Proceedings of the 37th International Conference on Machine Learning (ICML)",
+        "year": "2020"
+      },
+      "fields": {
+        "author": "Mukund Sundararajan and Kedar Dhamdhere and Ashish Agarwal",
+        "title": "The {Shapley} {Taylor} Interaction Index",
+        "booktitle": "Proceedings of the 37th International Conference on Machine Learning (ICML)",
+        "year": "2020",
+        "pages": "9259--9268",
+        "volume": "119",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "9259--9268"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "119"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v119/sundararajan20a.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "tsai2023faithshap",
+      "type": "article",
+      "original": {
+        "author": "Che-Ping Tsai and Chih-Kuan Yeh and Pradeep Ravikumar",
+        "title": "Faith-{Shap}: The Faithful {Shapley} Interaction Index",
+        "journal": "Journal of Machine Learning Research",
+        "volume": "24",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Che-Ping Tsai and Chih-Kuan Yeh and Pradeep Ravikumar",
+        "title": "Faith-{Shap}: The Faithful {Shapley} Interaction Index",
+        "journal": "Journal of Machine Learning Research",
+        "volume": "24",
+        "year": "2023",
+        "number": "94",
+        "pages": "1--42"
+      },
+      "changes": {
+        "number": {
+          "before": null,
+          "after": "94"
+        },
+        "pages": {
+          "before": null,
+          "after": "1--42"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://jmlr.org/papers/v24/22-0202.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "ren2023sparse",
+      "type": "inproceedings",
+      "original": {
+        "author": "Jie Ren and Mingjie Li and Qirui Chen and Huiqi Deng and Quanshi Zhang",
+        "title": "Defining and Quantifying the Emergence of Sparse Concepts in {DNNs}",
+        "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Jie Ren and Mingjie Li and Qirui Chen and Huiqi Deng and Quanshi Zhang",
+        "title": "Defining and Quantifying the Emergence of Sparse Concepts in {DNNs}",
+        "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "year": "2023",
+        "pages": "20280--20289",
+        "doi": "10.1109/CVPR52729.2023.01942",
+        "url": "https://doi.org/10.1109/CVPR52729.2023.01942"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/CVPR52729.2023.01942"
+        },
+        "pages": {
+          "before": null,
+          "after": "20280--20289"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1109/CVPR52729.2023.01942"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1109/cvpr52729.2023.01942"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "li2023symbolic",
+      "type": "inproceedings",
+      "original": {
+        "author": "Mingjie Li and Quanshi Zhang",
+        "title": "Does a Neural Network Really Encode Symbolic Concepts?",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Mingjie Li and Quanshi Zhang",
+        "title": "Does a Neural Network Really Encode Symbolic Concepts?",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023",
+        "pages": "20452--20469",
+        "volume": "202",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "20452--20469"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "202"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v202/li23at.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "ren2024arrived",
+      "type": "inproceedings",
+      "original": {
+        "author": "Qihan Ren and Jiayang Gao and Wen Shen and Quanshi Zhang",
+        "title": "Where We Have Arrived in Proving the Emergence of Sparse Interaction Primitives in {DNNs}",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Qihan Ren and Jiayang Gao and Wen Shen and Quanshi Zhang",
+        "title": "Where We Have Arrived in Proving the Emergence of Sparse Interaction Primitives in {DNNs}",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2305.01939",
+        "https://openreview.net/forum?id=3pWSL8My6B"
+      ],
+      "note": "Retained the ICLR published title; the later arXiv title differs.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "ren2023masked",
+      "type": "inproceedings",
+      "original": {
+        "author": "Jie Ren and Zhanpeng Zhou and Qirui Chen and Quanshi Zhang",
+        "title": "Can We Faithfully Represent Masked States to Compute {Shapley} Values on a {DNN}?",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Jie Ren and Zhanpeng Zhou and Qirui Chen and Quanshi Zhang",
+        "title": "Can We Faithfully Represent Masked States to Compute {Shapley} Values on a {DNN}?",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2023"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://openreview.net/forum?id=YV8tP7bW6Kt"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "chen2024generalizable",
+      "type": "inproceedings",
+      "original": {
+        "author": "Lu Chen and Siyu Lou and Benhao Huang and Quanshi Zhang",
+        "title": "Defining and Extracting Generalizable Interaction Primitives from {DNNs}",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Lu Chen and Siyu Lou and Benhao Huang and Quanshi Zhang",
+        "title": "Defining and Extracting Generalizable Interaction Primitives from {DNNs}",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2401.16318",
+        "https://openreview.net/forum?id=OCqyFVFNeF"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "zhou2024generalization",
+      "type": "inproceedings",
+      "original": {
+        "author": "Huilin Zhou and Hao Zhang and Huiqi Deng and Dongrui Liu and Wen Shen and Shih-Han Chan and Quanshi Zhang",
+        "title": "Explaining Generalization Power of a {DNN} Using Interactive Concepts",
+        "booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Huilin Zhou and Hao Zhang and Huiqi Deng and Dongrui Liu and Wen Shen and Shih-Han Chan and Quanshi Zhang",
+        "title": "Explaining Generalization Power of a {DNN} Using Interactive Concepts",
+        "booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "year": "2024",
+        "volume": "38",
+        "pages": "17105--17113",
+        "doi": "10.1609/aaai.v38i15.29655",
+        "url": "https://doi.org/10.1609/aaai.v38i15.29655"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1609/aaai.v38i15.29655"
+        },
+        "number": {
+          "before": null,
+          "after": "15"
+        },
+        "pages": {
+          "before": null,
+          "after": "17105--17113"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1609/aaai.v38i15.29655"
+        },
+        "volume": {
+          "before": null,
+          "after": "38"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1609/aaai.v38i15.29655"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Removed redundant number={15} on @inproceedings with volume={38} to eliminate ACM-Reference-Format.bst volume+number warning; DOI 10.1609/aaai.v38i15.29655 and pages 17105--17113 preserved."
+    },
+    {
+      "key": "li2026pruning",
+      "type": "misc",
+      "original": {
+        "author": "Fangbo Li and Junpeng Zhang and Qihan Ren and Quanshi Zhang",
+        "title": "How Does Parameter Pruning Reshape {DNN} Representations? An Interaction-Driven Exploration",
+        "year": "2026",
+        "eprint": "2609.06483",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Fangbo Li and Junpeng Zhang and Qihan Ren and Quanshi Zhang",
+        "title": "How Does Parameter Pruning Reshape {DNN} Representations? An Interaction-Driven Exploration",
+        "year": "2026",
+        "eprint": "2609.06483",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2609.06483"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2609.06483"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2609.06483"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2609.06483) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "wang2026kd",
+      "type": "inproceedings",
+      "original": {
+        "author": "Qingzhuo Wang and Ruiyang Qin and Zhenxin Qin and Wen Shen and Zhihua Wei",
+        "title": "A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions",
+        "year": "2026",
+        "eprint": "2607.08776",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Qingzhuo Wang and Ruiyang Qin and Zhenxin Qin and Wen Shen and Zhihua Wei",
+        "title": "A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions",
+        "year": "2026",
+        "pages": "129502--129537",
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+        "volume": "306",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "archivePrefix": {
+          "before": "arXiv",
+          "after": null
+        },
+        "booktitle": {
+          "before": null,
+          "after": "Proceedings of the 43rd International Conference on Machine Learning"
+        },
+        "eprint": {
+          "before": "2607.08776",
+          "after": null
+        },
+        "pages": {
+          "before": null,
+          "after": "129502--129537"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "306"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2607.08776",
+        "https://proceedings.mlr.press/v306/wang26gj.html"
+      ],
+      "note": "Upgraded arXiv to ICML 2026 / PMLR 306; no proceedings DOI assigned.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "frantar2023gptq",
+      "type": "inproceedings",
+      "original": {
+        "author": "Elias Frantar and Saleh Ashkboos and Torsten Hoefler and Dan Alistarh",
+        "title": "{GPTQ}: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Elias Frantar and Saleh Ashkboos and Torsten Hoefler and Dan Alistarh",
+        "title": "{GPTQ}: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2023"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://openreview.net/forum?id=tcbBPnfwxS"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "lin2024awq",
+      "type": "inproceedings",
+      "original": {
+        "author": "Ji Lin and Jiaming Tang and Haotian Tang and Shang Yang and Wei-Ming Chen and Wei-Chen Wang and Guangxuan Xiao and Xingyu Dang and Chuang Gan and Song Han",
+        "title": "{AWQ}: Activation-aware Weight Quantization for On-Device {LLM} Compression and Acceleration",
+        "booktitle": "Proceedings of Machine Learning and Systems (MLSys)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Ji Lin and Jiaming Tang and Haotian Tang and Shang Yang and Wei-Ming Chen and Wei-Chen Wang and Guangxuan Xiao and Xingyu Dang and Chuang Gan and Song Han",
+        "title": "{AWQ}: Activation-aware Weight Quantization for On-Device {LLM} Compression and Acceleration",
+        "booktitle": "Proceedings of Machine Learning and Systems (MLSys)",
+        "year": "2024",
+        "volume": "6",
+        "pages": "87--100"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "87--100"
+        },
+        "volume": {
+          "before": null,
+          "after": "6"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html"
+      ],
+      "note": "Verified the ten-author MLSys 2024 version, not the distinct six-author 2025 SIGARCH reprint.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "frantar2023sparsegpt",
+      "type": "inproceedings",
+      "original": {
+        "author": "Elias Frantar and Dan Alistarh",
+        "title": "{SparseGPT}: Massive Language Models Can Be Accurately Pruned in One-Shot",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Elias Frantar and Dan Alistarh",
+        "title": "{SparseGPT}: Massive Language Models Can Be Accurately Pruned in One-Shot",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023",
+        "pages": "10323--10337",
+        "volume": "202",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "10323--10337"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "202"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v202/frantar23a.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "sun2024wanda",
+      "type": "inproceedings",
+      "original": {
+        "author": "Mingjie Sun and Zhuang Liu and Anna Bair and J. Zico Kolter",
+        "title": "A Simple and Effective Pruning Approach for Large Language Models",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Mingjie Sun and Zhuang Liu and Anna Bair and J. Zico Kolter",
+        "title": "A Simple and Effective Pruning Approach for Large Language Models",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/14c856c7a41297804de4c4890e846b25-Abstract-Conference.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "dettmers2023qlora",
+      "type": "inproceedings",
+      "original": {
+        "author": "Tim Dettmers and Artidoro Pagnoni and Ari Holtzman and Luke Zettlemoyer",
+        "title": "{QLoRA}: Efficient Finetuning of Quantized {LLMs}",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Tim Dettmers and Artidoro Pagnoni and Ari Holtzman and Luke Zettlemoyer",
+        "title": "{QLoRA}: Efficient Finetuning of Quantized {LLMs}",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2023",
+        "volume": "36",
+        "doi": "10.52202/075280-0441",
+        "pages": "10088--10115",
+        "url": "https://doi.org/10.52202/075280-0441"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.52202/075280-0441"
+        },
+        "pages": {
+          "before": null,
+          "after": "10088--10115"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.52202/075280-0441"
+        },
+        "volume": {
+          "before": null,
+          "after": "36"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "xiao2023smoothquant",
+      "type": "inproceedings",
+      "original": {
+        "author": "Guangxuan Xiao and Ji Lin and Mickael Seznec and Hao Wu and Julien Demouth and Song Han",
+        "title": "{SmoothQuant}: Accurate and Efficient Post-Training Quantization for Large Language Models",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Guangxuan Xiao and Ji Lin and Mickael Seznec and Hao Wu and Julien Demouth and Song Han",
+        "title": "{SmoothQuant}: Accurate and Efficient Post-Training Quantization for Large Language Models",
+        "booktitle": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+        "year": "2023",
+        "pages": "38087--38099",
+        "volume": "202",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "38087--38099"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "202"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v202/xiao23c.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "micikevicius2022fp8",
+      "type": "misc",
+      "original": {
+        "author": "Paulius Micikevicius and others",
+        "title": "{FP8} Formats for Deep Learning",
+        "year": "2022",
+        "eprint": "2209.05433",
+        "archivePrefix": "arXiv",
+        "xverify": "VERIFY full author list"
+      },
+      "fields": {
+        "author": "Micikevicius, Paulius and Stosic, Dusan and Burgess, Neil and Cornea, Marius and Dubey, Pradeep and Grisenthwaite, Richard and Ha, Sangwon and Heinecke, Alexander and Judd, Patrick and Kamalu, John and Mellempudi, Naveen and Oberman, Stuart and Shoeybi, Mohammad and Siu, Michael and Wu, Hao",
+        "title": "{FP8} Formats for Deep Learning",
+        "year": "2022",
+        "eprint": "2209.05433",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2209.05433"
+      },
+      "changes": {
+        "author": {
+          "before": "Paulius Micikevicius and others",
+          "after": "Micikevicius, Paulius and Stosic, Dusan and Burgess, Neil and Cornea, Marius and Dubey, Pradeep and Grisenthwaite, Richard and Ha, Sangwon and Heinecke, Alexander and Judd, Patrick and Kamalu, John and Mellempudi, Naveen and Oberman, Stuart and Shoeybi, Mohammad and Siu, Michael and Wu, Hao"
+        },
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2209.05433"
+        },
+        "xverify": {
+          "before": "VERIFY full author list",
+          "after": null
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2209.05433"
+      ],
+      "note": "Expanded all 15 authors; removed xverify. No formal proceedings version located.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2209.05433) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "llamacpp",
+      "type": "misc",
+      "original": {
+        "author": "{ggml-org}",
+        "title": "llama.cpp: {LLM} Inference in {C/C++}",
+        "howpublished": "\\url{https://github.com/ggml-org/llama.cpp}",
+        "year": "2026"
+      },
+      "fields": {
+        "author": "{ggml-org}",
+        "title": "llama.cpp: {LLM} Inference in {C/C++}",
+        "howpublished": "\\url{https://github.com/ggml-org/llama.cpp}",
+        "year": "2026"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kwon2023vllm",
+      "type": "inproceedings",
+      "original": {
+        "author": "Woosuk Kwon and Zhuohan Li and Siyuan Zhuang and Ying Sheng and Lianmin Zheng and Cody Hao Yu and Joseph E. Gonzalez and Hao Zhang and Ion Stoica",
+        "title": "Efficient Memory Management for Large Language Model Serving with {PagedAttention}",
+        "booktitle": "Proceedings of the 29th Symposium on Operating Systems Principles (SOSP)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Woosuk Kwon and Zhuohan Li and Siyuan Zhuang and Ying Sheng and Lianmin Zheng and Cody Hao Yu and Joseph E. Gonzalez and Hao Zhang and Ion Stoica",
+        "title": "Efficient Memory Management for Large Language Model Serving with {PagedAttention}",
+        "booktitle": "Proceedings of the 29th Symposium on Operating Systems Principles (SOSP)",
+        "year": "2023",
+        "pages": "611--626",
+        "doi": "10.1145/3600006.3613165",
+        "url": "https://doi.org/10.1145/3600006.3613165"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3600006.3613165"
+        },
+        "pages": {
+          "before": null,
+          "after": "611--626"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3600006.3613165"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3600006.3613165"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "grattafiori2024llama3",
+      "type": "misc",
+      "original": {
+        "author": "Aaron Grattafiori and others",
+        "title": "The {Llama} 3 Herd of Models",
+        "year": "2024",
+        "eprint": "2407.21783",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Grattafiori, Aaron and Dubey, Abhimanyu and Jauhri, Abhinav and Pandey, Abhinav and Kadian, Abhishek and Al-Dahle, Ahmad and Letman, Aiesha and Mathur, Akhil and Schelten, Alan and Vaughan, Alex and Yang, Amy and Fan, Angela and Goyal, Anirudh and Hartshorn, Anthony and Yang, Aobo and Mitra, Archi and Sravankumar, Archie and Korenev, Artem and Hinsvark, Arthur and Rao, Arun and Zhang, Aston and Rodriguez, Aurelien and Gregerson, Austen and Spataru, Ava and Roziere, Baptiste and Biron, Bethany and Tang, Binh and Chern, Bobbie and Caucheteux, Charlotte and Nayak, Chaya and Bi, Chloe and Marra, Chris and McConnell, Chris and Keller, Christian and Touret, Christophe and Wu, Chunyang and Wong, Corinne and Ferrer, Cristian Canton and Nikolaidis, Cyrus and Allonsius, Damien and Song, Daniel and Pintz, Danielle and Livshits, Danny and Wyatt, Danny and Esiobu, David and Choudhary, Dhruv and Mahajan, Dhruv and Garcia-Olano, Diego and Perino, Diego and Hupkes, Dieuwke and Lakomkin, Egor and AlBadawy, Ehab and Lobanova, Elina and Dinan, Emily and Smith, Eric Michael and Radenovic, Filip and Guzmán, Francisco and Zhang, Frank and Synnaeve, Gabriel and Lee, Gabrielle and Anderson, Georgia Lewis and Thattai, Govind and Nail, Graeme and Mialon, Gregoire and Pang, Guan and Cucurell, Guillem and Nguyen, Hailey and Korevaar, Hannah and Xu, Hu and Touvron, Hugo and Zarov, Iliyan and Ibarra, Imanol Arrieta and Kloumann, Isabel and Misra, Ishan and Evtimov, Ivan and Zhang, Jack and Copet, Jade and Lee, Jaewon and Geffert, Jan and Vranes, Jana and Park, Jason and Mahadeokar, Jay and Shah, Jeet and van der Linde, Jelmer and Billock, Jennifer and Hong, Jenny and Lee, Jenya and Fu, Jeremy and Chi, Jianfeng and Huang, Jianyu and Liu, Jiawen and Wang, Jie and Yu, Jiecao and Bitton, Joanna and Spisak, Joe and Park, Jongsoo and Rocca, Joseph and Johnstun, Joshua and Saxe, Joshua and Jia, Junteng and Alwala, Kalyan Vasuden and Prasad, Karthik and Upasani, Kartikeya and Plawiak, Kate and Li, Ke and Heafield, Kenneth and Stone, Kevin and El-Arini, Khalid and Iyer, Krithika and Malik, Kshitiz and Chiu, Kuenley and Bhalla, Kunal and Lakhotia, Kushal and Rantala-Yeary, Lauren and van der Maaten, Laurens and Chen, Lawrence and Tan, Liang and Jenkins, Liz and Martin, Louis and Madaan, Lovish and Malo, Lubo and Blecher, Lukas and Landzaat, Lukas and de Oliveira, Luke and Muzzi, Madeline and Pasupuleti, Mahesh and Singh, Mannat and Paluri, Manohar and Kardas, Marcin and Tsimpoukelli, Maria and Oldham, Mathew and Rita, Mathieu and Pavlova, Maya and Kambadur, Melanie and Lewis, Mike and Si, Min and Singh, Mitesh Kumar and Hassan, Mona and Goyal, Naman and Torabi, Narjes and Bashlykov, Nikolay and Bogoychev, Nikolay and Chatterji, Niladri and Zhang, Ning and Duchenne, Olivier and Çelebi, Onur and Alrassy, Patrick and Zhang, Pengchuan and Li, Pengwei and Vasic, Petar and Weng, Peter and Bhargava, Prajjwal and Dubal, Pratik and Krishnan, Praveen and Koura, Punit Singh and Xu, Puxin and He, Qing and Dong, Qingxiao and Srinivasan, Ragavan and Ganapathy, Raj and Calderer, Ramon and Cabral, Ricardo Silveira and Stojnic, Robert and Raileanu, Roberta and Maheswari, Rohan and Girdhar, Rohit and Patel, Rohit and Sauvestre, Romain and Polidoro, Ronnie and Sumbaly, Roshan and Taylor, Ross and Silva, Ruan and Hou, Rui and Wang, Rui and Hosseini, Saghar and Chennabasappa, Sahana and Singh, Sanjay and Bell, Sean and Kim, Seohyun Sonia and Edunov, Sergey and Nie, Shaoliang and Narang, Sharan and Raparthy, Sharath and Shen, Sheng and Wan, Shengye and Bhosale, Shruti and Zhang, Shun and Vandenhende, Simon and Batra, Soumya and Whitman, Spencer and Sootla, Sten and Collot, Stephane and Gururangan, Suchin and Borodinsky, Sydney and Herman, Tamar and Fowler, Tara and Sheasha, Tarek and Georgiou, Thomas and Scialom, Thomas and Speckbacher, Tobias and Mihaylov, Todor and Xiao, Tong and Karn, Ujjwal and Goswami, Vedanuj and Gupta, Vibhor and Ramanathan, Vignesh and Kerkez, Viktor and Gonguet, Vincent and Do, Virginie and Vogeti, Vish and Albiero, Vítor and Petrovic, Vladan and Chu, Weiwei and Xiong, Wenhan and Fu, Wenyin and Meers, Whitney and Martinet, Xavier and Wang, Xiaodong and Wang, Xiaofang and Tan, Xiaoqing Ellen and Xia, Xide and Xie, Xinfeng and Jia, Xuchao and Wang, Xuewei and Goldschlag, Yaelle and Gaur, Yashesh and Babaei, Yasmine and Wen, Yi and Song, Yiwen and Zhang, Yuchen and Li, Yue and Mao, Yuning and Coudert, Zacharie Delpierre and Yan, Zheng and Chen, Zhengxing and Papakipos, Zoe and Singh, Aaditya and Srivastava, Aayushi and Jain, Abha and Kelsey, Adam and Shajnfeld, Adam and Gangidi, Adithya and Victoria, Adolfo and Goldstand, Ahuva and Menon, Ajay and Sharma, Ajay and Boesenberg, Alex and Baevski, Alexei and Feinstein, Allie and Kallet, Amanda and Sangani, Amit and Teo, Amos and Yunus, Anam and Lupu, Andrei and Alvarado, Andres and Caples, Andrew and Gu, Andrew and Ho, Andrew and Poulton, Andrew and Ryan, Andrew and Ramchandani, Ankit and Dong, Annie and Franco, Annie and Goyal, Anuj and Saraf, Aparajita and Chowdhury, Arkabandhu and Gabriel, Ashley and Bharambe, Ashwin and Eisenman, Assaf and Yazdan, Azadeh and James, Beau and Maurer, Ben and Leonhardi, Benjamin and Huang, Bernie and Loyd, Beth and De Paola, Beto and Paranjape, Bhargavi and Liu, Bing and Wu, Bo and Ni, Boyu and Hancock, Braden and Wasti, Bram and Spence, Brandon and Stojkovic, Brani and Gamido, Brian and Montalvo, Britt and Parker, Carl and Burton, Carly and Mejia, Catalina and Liu, Ce and Wang, Changhan and Kim, Changkyu and Zhou, Chao and Hu, Chester and Chu, Ching-Hsiang and Cai, Chris and Tindal, Chris and Feichtenhofer, Christoph and Gao, Cynthia and Civin, Damon and Beaty, Dana and Kreymer, Daniel and Li, Daniel and Adkins, David and Xu, David and Testuggine, Davide and David, Delia and Parikh, Devi and Liskovich, Diana and Foss, Didem and Wang, Dingkang and Le, Duc and Holland, Dustin and Dowling, Edward and Jamil, Eissa and Montgomery, Elaine and Presani, Eleonora and Hahn, Emily and Wood, Emily and Le, Eric-Tuan and Brinkman, Erik and Arcaute, Esteban and Dunbar, Evan and Smothers, Evan and Sun, Fei and Kreuk, Felix and Tian, Feng and Kokkinos, Filippos and Ozgenel, Firat and Caggioni, Francesco and Kanayet, Frank and Seide, Frank and Florez, Gabriela Medina and Schwarz, Gabriella and Badeer, Gada and Swee, Georgia and Halpern, Gil and Herman, Grant and Sizov, Grigory and Zhang, Guangyi and Lakshminarayanan, Guna and Inan, Hakan and Shojanazeri, Hamid and Zou, Han and Wang, Hannah and Zha, Hanwen and Habeeb, Haroun and Rudolph, Harrison and Suk, Helen and Aspegren, Henry and Goldman, Hunter and Zhan, Hongyuan and Damlaj, Ibrahim and Molybog, Igor and Tufanov, Igor and Leontiadis, Ilias and Veliche, Irina-Elena and Gat, Itai and Weissman, Jake and Geboski, James and Kohli, James and Lam, Janice and Asher, Japhet and Gaya, Jean-Baptiste and Marcus, Jeff and Tang, Jeff and Chan, Jennifer and Zhen, Jenny and Reizenstein, Jeremy and Teboul, Jeremy and Zhong, Jessica and Jin, Jian and Yang, Jingyi and Cummings, Joe and Carvill, Jon and Shepard, Jon and McPhie, Jonathan and Torres, Jonathan and Ginsburg, Josh and Wang, Junjie and Wu, Kai and U, Kam Hou and Saxena, Karan and Khandelwal, Kartikay and Zand, Katayoun and Matosich, Kathy and Veeraraghavan, Kaushik and Michelena, Kelly and Li, Keqian and Jagadeesh, Kiran and Huang, Kun and Chawla, Kunal and Huang, Kyle and Chen, Lailin and Garg, Lakshya and A, Lavender and Silva, Leandro and Bell, Lee and Zhang, Lei and Guo, Liangpeng and Yu, Licheng and Moshkovich, Liron and Wehrstedt, Luca and Khabsa, Madian and Avalani, Manav and Bhatt, Manish and Mankus, Martynas and Hasson, Matan and Lennie, Matthew and Reso, Matthias and Groshev, Maxim and Naumov, Maxim and Lathi, Maya and Keneally, Meghan and Liu, Miao and Seltzer, Michael L. and Valko, Michal and Restrepo, Michelle and Patel, Mihir and Vyatskov, Mik and Samvelyan, Mikayel and Clark, Mike and Macey, Mike and Wang, Mike and Hermoso, Miquel Jubert and Metanat, Mo and Rastegari, Mohammad and Bansal, Munish and Santhanam, Nandhini and Parks, Natascha and White, Natasha and Bawa, Navyata and Singhal, Nayan and Egebo, Nick and Usunier, Nicolas and Mehta, Nikhil and Laptev, Nikolay Pavlovich and Dong, Ning and Cheng, Norman and Chernoguz, Oleg and Hart, Olivia and Salpekar, Omkar and Kalinli, Ozlem and Kent, Parkin and Parekh, Parth and Saab, Paul and Balaji, Pavan and Rittner, Pedro and Bontrager, Philip and Roux, Pierre and Dollar, Piotr and Zvyagina, Polina and Ratanchandani, Prashant and Yuvraj, Pritish and Liang, Qian and Alao, Rachad and Rodriguez, Rachel and Ayub, Rafi and Murthy, Raghotham and Nayani, Raghu and Mitra, Rahul and Parthasarathy, Rangaprabhu and Li, Raymond and Hogan, Rebekkah and Battey, Robin and Wang, Rocky and Howes, Russ and Rinott, Ruty and Mehta, Sachin and Siby, Sachin and Bondu, Sai Jayesh and Datta, Samyak and Chugh, Sara and Hunt, Sara and Dhillon, Sargun and Sidorov, Sasha and Pan, Satadru and Mahajan, Saurabh and Verma, Saurabh and Yamamoto, Seiji and Ramaswamy, Sharadh and Lindsay, Shaun and Lindsay, Shaun and Feng, Sheng and Lin, Shenghao and Zha, Shengxin Cindy and Patil, Shishir and Shankar, Shiva and Zhang, Shuqiang and Zhang, Shuqiang and Wang, Sinong and Agarwal, Sneha and Sajuyigbe, Soji and Chintala, Soumith and Max, Stephanie and Chen, Stephen and Kehoe, Steve and Satterfield, Steve and Govindaprasad, Sudarshan and Gupta, Sumit and Deng, Summer and Cho, Sungmin and Virk, Sunny and Subramanian, Suraj and Choudhury, Sy and Goldman, Sydney and Remez, Tal and Glaser, Tamar and Best, Tamara and Koehler, Thilo and Robinson, Thomas and Li, Tianhe and Zhang, Tianjun and Matthews, Tim and Chou, Timothy and Shaked, Tzook and Vontimitta, Varun and Ajayi, Victoria and Montanez, Victoria and Mohan, Vijai and Kumar, Vinay Satish and Mangla, Vishal and Ionescu, Vlad and Poenaru, Vlad and Mihailescu, Vlad Tiberiu and Ivanov, Vladimir and Li, Wei and Wang, Wenchen and Jiang, Wenwen and Bouaziz, Wes and Constable, Will and Tang, Xiaocheng and Wu, Xiaojian and Wang, Xiaolan and Wu, Xilun and Gao, Xinbo and Kleinman, Yaniv and Chen, Yanjun and Hu, Ye and Jia, Ye and Qi, Ye and Li, Yenda and Zhang, Yilin and Zhang, Ying and Adi, Yossi and Nam, Youngjin and Wang, Yu and Zhao, Yu and Hao, Yuchen and Qian, Yundi and Li, Yunlu and He, Yuzi and Rait, Zach and DeVito, Zachary and Rosnbrick, Zef and Wen, Zhaoduo and Yang, Zhenyu and Zhao, Zhiwei and Ma, Zhiyu",
+        "title": "The {Llama} 3 Herd of Models",
+        "year": "2024",
+        "eprint": "2407.21783",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2407.21783"
+      },
+      "changes": {
+        "author": {
+          "before": "Aaron Grattafiori and others",
+          "after": "Grattafiori, Aaron and Dubey, Abhimanyu and Jauhri, Abhinav and Pandey, Abhinav and Kadian, Abhishek and Al-Dahle, Ahmad and Letman, Aiesha and Mathur, Akhil and Schelten, Alan and Vaughan, Alex and Yang, Amy and Fan, Angela and Goyal, Anirudh and Hartshorn, Anthony and Yang, Aobo and Mitra, Archi and Sravankumar, Archie and Korenev, Artem and Hinsvark, Arthur and Rao, Arun and Zhang, Aston and Rodriguez, Aurelien and Gregerson, Austen and Spataru, Ava and Roziere, Baptiste and Biron, Bethany and Tang, Binh and Chern, Bobbie and Caucheteux, Charlotte and Nayak, Chaya and Bi, Chloe and Marra, Chris and McConnell, Chris and Keller, Christian and Touret, Christophe and Wu, Chunyang and Wong, Corinne and Ferrer, Cristian Canton and Nikolaidis, Cyrus and Allonsius, Damien and Song, Daniel and Pintz, Danielle and Livshits, Danny and Wyatt, Danny and Esiobu, David and Choudhary, Dhruv and Mahajan, Dhruv and Garcia-Olano, Diego and Perino, Diego and Hupkes, Dieuwke and Lakomkin, Egor and AlBadawy, Ehab and Lobanova, Elina and Dinan, Emily and Smith, Eric Michael and Radenovic, Filip and Guzmán, Francisco and Zhang, Frank and Synnaeve, Gabriel and Lee, Gabrielle and Anderson, Georgia Lewis and Thattai, Govind and Nail, Graeme and Mialon, Gregoire and Pang, Guan and Cucurell, Guillem and Nguyen, Hailey and Korevaar, Hannah and Xu, Hu and Touvron, Hugo and Zarov, Iliyan and Ibarra, Imanol Arrieta and Kloumann, Isabel and Misra, Ishan and Evtimov, Ivan and Zhang, Jack and Copet, Jade and Lee, Jaewon and Geffert, Jan and Vranes, Jana and Park, Jason and Mahadeokar, Jay and Shah, Jeet and van der Linde, Jelmer and Billock, Jennifer and Hong, Jenny and Lee, Jenya and Fu, Jeremy and Chi, Jianfeng and Huang, Jianyu and Liu, Jiawen and Wang, Jie and Yu, Jiecao and Bitton, Joanna and Spisak, Joe and Park, Jongsoo and Rocca, Joseph and Johnstun, Joshua and Saxe, Joshua and Jia, Junteng and Alwala, Kalyan Vasuden and Prasad, Karthik and Upasani, Kartikeya and Plawiak, Kate and Li, Ke and Heafield, Kenneth and Stone, Kevin and El-Arini, Khalid and Iyer, Krithika and Malik, Kshitiz and Chiu, Kuenley and Bhalla, Kunal and Lakhotia, Kushal and Rantala-Yeary, Lauren and van der Maaten, Laurens and Chen, Lawrence and Tan, Liang and Jenkins, Liz and Martin, Louis and Madaan, Lovish and Malo, Lubo and Blecher, Lukas and Landzaat, Lukas and de Oliveira, Luke and Muzzi, Madeline and Pasupuleti, Mahesh and Singh, Mannat and Paluri, Manohar and Kardas, Marcin and Tsimpoukelli, Maria and Oldham, Mathew and Rita, Mathieu and Pavlova, Maya and Kambadur, Melanie and Lewis, Mike and Si, Min and Singh, Mitesh Kumar and Hassan, Mona and Goyal, Naman and Torabi, Narjes and Bashlykov, Nikolay and Bogoychev, Nikolay and Chatterji, Niladri and Zhang, Ning and Duchenne, Olivier and Çelebi, Onur and Alrassy, Patrick and Zhang, Pengchuan and Li, Pengwei and Vasic, Petar and Weng, Peter and Bhargava, Prajjwal and Dubal, Pratik and Krishnan, Praveen and Koura, Punit Singh and Xu, Puxin and He, Qing and Dong, Qingxiao and Srinivasan, Ragavan and Ganapathy, Raj and Calderer, Ramon and Cabral, Ricardo Silveira and Stojnic, Robert and Raileanu, Roberta and Maheswari, Rohan and Girdhar, Rohit and Patel, Rohit and Sauvestre, Romain and Polidoro, Ronnie and Sumbaly, Roshan and Taylor, Ross and Silva, Ruan and Hou, Rui and Wang, Rui and Hosseini, Saghar and Chennabasappa, Sahana and Singh, Sanjay and Bell, Sean and Kim, Seohyun Sonia and Edunov, Sergey and Nie, Shaoliang and Narang, Sharan and Raparthy, Sharath and Shen, Sheng and Wan, Shengye and Bhosale, Shruti and Zhang, Shun and Vandenhende, Simon and Batra, Soumya and Whitman, Spencer and Sootla, Sten and Collot, Stephane and Gururangan, Suchin and Borodinsky, Sydney and Herman, Tamar and Fowler, Tara and Sheasha, Tarek and Georgiou, Thomas and Scialom, Thomas and Speckbacher, Tobias and Mihaylov, Todor and Xiao, Tong and Karn, Ujjwal and Goswami, Vedanuj and Gupta, Vibhor and Ramanathan, Vignesh and Kerkez, Viktor and Gonguet, Vincent and Do, Virginie and Vogeti, Vish and Albiero, Vítor and Petrovic, Vladan and Chu, Weiwei and Xiong, Wenhan and Fu, Wenyin and Meers, Whitney and Martinet, Xavier and Wang, Xiaodong and Wang, Xiaofang and Tan, Xiaoqing Ellen and Xia, Xide and Xie, Xinfeng and Jia, Xuchao and Wang, Xuewei and Goldschlag, Yaelle and Gaur, Yashesh and Babaei, Yasmine and Wen, Yi and Song, Yiwen and Zhang, Yuchen and Li, Yue and Mao, Yuning and Coudert, Zacharie Delpierre and Yan, Zheng and Chen, Zhengxing and Papakipos, Zoe and Singh, Aaditya and Srivastava, Aayushi and Jain, Abha and Kelsey, Adam and Shajnfeld, Adam and Gangidi, Adithya and Victoria, Adolfo and Goldstand, Ahuva and Menon, Ajay and Sharma, Ajay and Boesenberg, Alex and Baevski, Alexei and Feinstein, Allie and Kallet, Amanda and Sangani, Amit and Teo, Amos and Yunus, Anam and Lupu, Andrei and Alvarado, Andres and Caples, Andrew and Gu, Andrew and Ho, Andrew and Poulton, Andrew and Ryan, Andrew and Ramchandani, Ankit and Dong, Annie and Franco, Annie and Goyal, Anuj and Saraf, Aparajita and Chowdhury, Arkabandhu and Gabriel, Ashley and Bharambe, Ashwin and Eisenman, Assaf and Yazdan, Azadeh and James, Beau and Maurer, Ben and Leonhardi, Benjamin and Huang, Bernie and Loyd, Beth and De Paola, Beto and Paranjape, Bhargavi and Liu, Bing and Wu, Bo and Ni, Boyu and Hancock, Braden and Wasti, Bram and Spence, Brandon and Stojkovic, Brani and Gamido, Brian and Montalvo, Britt and Parker, Carl and Burton, Carly and Mejia, Catalina and Liu, Ce and Wang, Changhan and Kim, Changkyu and Zhou, Chao and Hu, Chester and Chu, Ching-Hsiang and Cai, Chris and Tindal, Chris and Feichtenhofer, Christoph and Gao, Cynthia and Civin, Damon and Beaty, Dana and Kreymer, Daniel and Li, Daniel and Adkins, David and Xu, David and Testuggine, Davide and David, Delia and Parikh, Devi and Liskovich, Diana and Foss, Didem and Wang, Dingkang and Le, Duc and Holland, Dustin and Dowling, Edward and Jamil, Eissa and Montgomery, Elaine and Presani, Eleonora and Hahn, Emily and Wood, Emily and Le, Eric-Tuan and Brinkman, Erik and Arcaute, Esteban and Dunbar, Evan and Smothers, Evan and Sun, Fei and Kreuk, Felix and Tian, Feng and Kokkinos, Filippos and Ozgenel, Firat and Caggioni, Francesco and Kanayet, Frank and Seide, Frank and Florez, Gabriela Medina and Schwarz, Gabriella and Badeer, Gada and Swee, Georgia and Halpern, Gil and Herman, Grant and Sizov, Grigory and Zhang, Guangyi and Lakshminarayanan, Guna and Inan, Hakan and Shojanazeri, Hamid and Zou, Han and Wang, Hannah and Zha, Hanwen and Habeeb, Haroun and Rudolph, Harrison and Suk, Helen and Aspegren, Henry and Goldman, Hunter and Zhan, Hongyuan and Damlaj, Ibrahim and Molybog, Igor and Tufanov, Igor and Leontiadis, Ilias and Veliche, Irina-Elena and Gat, Itai and Weissman, Jake and Geboski, James and Kohli, James and Lam, Janice and Asher, Japhet and Gaya, Jean-Baptiste and Marcus, Jeff and Tang, Jeff and Chan, Jennifer and Zhen, Jenny and Reizenstein, Jeremy and Teboul, Jeremy and Zhong, Jessica and Jin, Jian and Yang, Jingyi and Cummings, Joe and Carvill, Jon and Shepard, Jon and McPhie, Jonathan and Torres, Jonathan and Ginsburg, Josh and Wang, Junjie and Wu, Kai and U, Kam Hou and Saxena, Karan and Khandelwal, Kartikay and Zand, Katayoun and Matosich, Kathy and Veeraraghavan, Kaushik and Michelena, Kelly and Li, Keqian and Jagadeesh, Kiran and Huang, Kun and Chawla, Kunal and Huang, Kyle and Chen, Lailin and Garg, Lakshya and A, Lavender and Silva, Leandro and Bell, Lee and Zhang, Lei and Guo, Liangpeng and Yu, Licheng and Moshkovich, Liron and Wehrstedt, Luca and Khabsa, Madian and Avalani, Manav and Bhatt, Manish and Mankus, Martynas and Hasson, Matan and Lennie, Matthew and Reso, Matthias and Groshev, Maxim and Naumov, Maxim and Lathi, Maya and Keneally, Meghan and Liu, Miao and Seltzer, Michael L. and Valko, Michal and Restrepo, Michelle and Patel, Mihir and Vyatskov, Mik and Samvelyan, Mikayel and Clark, Mike and Macey, Mike and Wang, Mike and Hermoso, Miquel Jubert and Metanat, Mo and Rastegari, Mohammad and Bansal, Munish and Santhanam, Nandhini and Parks, Natascha and White, Natasha and Bawa, Navyata and Singhal, Nayan and Egebo, Nick and Usunier, Nicolas and Mehta, Nikhil and Laptev, Nikolay Pavlovich and Dong, Ning and Cheng, Norman and Chernoguz, Oleg and Hart, Olivia and Salpekar, Omkar and Kalinli, Ozlem and Kent, Parkin and Parekh, Parth and Saab, Paul and Balaji, Pavan and Rittner, Pedro and Bontrager, Philip and Roux, Pierre and Dollar, Piotr and Zvyagina, Polina and Ratanchandani, Prashant and Yuvraj, Pritish and Liang, Qian and Alao, Rachad and Rodriguez, Rachel and Ayub, Rafi and Murthy, Raghotham and Nayani, Raghu and Mitra, Rahul and Parthasarathy, Rangaprabhu and Li, Raymond and Hogan, Rebekkah and Battey, Robin and Wang, Rocky and Howes, Russ and Rinott, Ruty and Mehta, Sachin and Siby, Sachin and Bondu, Sai Jayesh and Datta, Samyak and Chugh, Sara and Hunt, Sara and Dhillon, Sargun and Sidorov, Sasha and Pan, Satadru and Mahajan, Saurabh and Verma, Saurabh and Yamamoto, Seiji and Ramaswamy, Sharadh and Lindsay, Shaun and Lindsay, Shaun and Feng, Sheng and Lin, Shenghao and Zha, Shengxin Cindy and Patil, Shishir and Shankar, Shiva and Zhang, Shuqiang and Zhang, Shuqiang and Wang, Sinong and Agarwal, Sneha and Sajuyigbe, Soji and Chintala, Soumith and Max, Stephanie and Chen, Stephen and Kehoe, Steve and Satterfield, Steve and Govindaprasad, Sudarshan and Gupta, Sumit and Deng, Summer and Cho, Sungmin and Virk, Sunny and Subramanian, Suraj and Choudhury, Sy and Goldman, Sydney and Remez, Tal and Glaser, Tamar and Best, Tamara and Koehler, Thilo and Robinson, Thomas and Li, Tianhe and Zhang, Tianjun and Matthews, Tim and Chou, Timothy and Shaked, Tzook and Vontimitta, Varun and Ajayi, Victoria and Montanez, Victoria and Mohan, Vijai and Kumar, Vinay Satish and Mangla, Vishal and Ionescu, Vlad and Poenaru, Vlad and Mihailescu, Vlad Tiberiu and Ivanov, Vladimir and Li, Wei and Wang, Wenchen and Jiang, Wenwen and Bouaziz, Wes and Constable, Will and Tang, Xiaocheng and Wu, Xiaojian and Wang, Xiaolan and Wu, Xilun and Gao, Xinbo and Kleinman, Yaniv and Chen, Yanjun and Hu, Ye and Jia, Ye and Qi, Ye and Li, Yenda and Zhang, Yilin and Zhang, Ying and Adi, Yossi and Nam, Youngjin and Wang, Yu and Zhao, Yu and Hao, Yuchen and Qian, Yundi and Li, Yunlu and He, Yuzi and Rait, Zach and DeVito, Zachary and Rosnbrick, Zef and Wen, Zhaoduo and Yang, Zhenyu and Zhao, Zhiwei and Ma, Zhiyu"
+        },
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2407.21783"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2407.21783"
+      ],
+      "note": "Expanded the arXiv contributor list; joined the two malformed split names Guangyi Zhang and Yu Wang using the PDF contributor list. No formal proceedings version located.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2407.21783) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "qwen2025qwen25",
+      "type": "misc",
+      "original": {
+        "author": "{Qwen Team}",
+        "title": "{Qwen2.5} Technical Report",
+        "year": "2024",
+        "eprint": "2412.15115",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Yang, An and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Li, Chengyuan and Liu, Dayiheng and Huang, Fei and Wei, Haoran and Lin, Huan and Yang, Jian and Tu, Jianhong and Zhang, Jianwei and Yang, Jianxin and Yang, Jiaxi and Zhou, Jingren and Lin, Junyang and Dang, Kai and Lu, Keming and Bao, Keqin and Yang, Kexin and Yu, Le and Li, Mei and Xue, Mingfeng and Zhang, Pei and Zhu, Qin and Men, Rui and Lin, Runji and Li, Tianhao and Tang, Tianyi and Xia, Tingyu and Ren, Xingzhang and Ren, Xuancheng and Fan, Yang and Su, Yang and Zhang, Yichang and Wan, Yu and Liu, Yuqiong and Cui, Zeyu and Zhang, Zhenru and Qiu, Zihan",
+        "title": "{Qwen2.5} Technical Report",
+        "year": "2025",
+        "eprint": "2412.15115",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2412.15115"
+      },
+      "changes": {
+        "author": {
+          "before": "{Qwen Team}",
+          "after": "Yang, An and Yang, Baosong and Zhang, Beichen and Hui, Binyuan and Zheng, Bo and Yu, Bowen and Li, Chengyuan and Liu, Dayiheng and Huang, Fei and Wei, Haoran and Lin, Huan and Yang, Jian and Tu, Jianhong and Zhang, Jianwei and Yang, Jianxin and Yang, Jiaxi and Zhou, Jingren and Lin, Junyang and Dang, Kai and Lu, Keming and Bao, Keqin and Yang, Kexin and Yu, Le and Li, Mei and Xue, Mingfeng and Zhang, Pei and Zhu, Qin and Men, Rui and Lin, Runji and Li, Tianhao and Tang, Tianyi and Xia, Tingyu and Ren, Xingzhang and Ren, Xuancheng and Fan, Yang and Su, Yang and Zhang, Yichang and Wan, Yu and Liu, Yuqiong and Cui, Zeyu and Zhang, Zhenru and Qiu, Zihan"
+        },
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2412.15115"
+        },
+        "year": {
+          "before": "2024",
+          "after": "2025"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2412.15115"
+      ],
+      "note": "Expanded named contributors, omitting the spurious Qwen/colon pseudo-authors in arXiv export; year follows the dated January 2025 PDF/version. First arXiv release was December 2024. No formal proceedings version located.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2412.15115) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "dutta2024accuracy",
+      "type": "inproceedings",
+      "original": {
+        "author": "Abhinav Dutta and Sanjeev Krishnan and Nipun Kwatra and Ramachandran Ramjee",
+        "title": "Accuracy is Not All You Need",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Abhinav Dutta and Sanjeev Krishnan and Nipun Kwatra and Ramachandran Ramjee",
+        "title": "Accuracy is Not All You Need",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2024",
+        "volume": "37",
+        "doi": "10.52202/079017-3950",
+        "pages": "124347--124390",
+        "url": "https://doi.org/10.52202/079017-3950"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.52202/079017-3950"
+        },
+        "pages": {
+          "before": null,
+          "after": "124347--124390"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.52202/079017-3950"
+        },
+        "volume": {
+          "before": null,
+          "after": "37"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e0e956681b04ac126679e8c7dd706b2e-Abstract-Conference.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kurtic2024bf16",
+      "type": "inproceedings",
+      "original": {
+        "author": "Eldar Kurtic and Alexandre Marques and Shubhra Pandit and Mark Kurtz and Dan Alistarh",
+        "title": "``{Give} Me {BF16} or Give Me Death''? Accuracy-Performance Trade-Offs in {LLM} Quantization",
+        "year": "2024",
+        "eprint": "2411.02355",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Eldar Kurtic and Alexandre Noll Marques and Shubhra Pandit and Mark Kurtz and Dan Alistarh",
+        "title": "``{Give} Me {BF16} or Give Me Death''? Accuracy-Performance Trade-Offs in {LLM} Quantization",
+        "year": "2025",
+        "doi": "10.18653/v1/2025.acl-long.1304",
+        "pages": "26872--26886",
+        "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+        "url": "https://aclanthology.org/2025.acl-long.1304/"
+      },
+      "changes": {
+        "archivePrefix": {
+          "before": "arXiv",
+          "after": null
+        },
+        "author": {
+          "before": "Eldar Kurtic and Alexandre Marques and Shubhra Pandit and Mark Kurtz and Dan Alistarh",
+          "after": "Eldar Kurtic and Alexandre Noll Marques and Shubhra Pandit and Mark Kurtz and Dan Alistarh"
+        },
+        "booktitle": {
+          "before": null,
+          "after": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1304"
+        },
+        "eprint": {
+          "before": "2411.02355",
+          "after": null
+        },
+        "pages": {
+          "before": null,
+          "after": "26872--26886"
+        },
+        "url": {
+          "before": null,
+          "after": "https://aclanthology.org/2025.acl-long.1304/"
+        },
+        "year": {
+          "before": "2024",
+          "after": "2025"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2025.acl-long.1304/"
+      ],
+      "note": "Upgraded arXiv to ACL 2025; completed Alexandre Noll Marques.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "jaiswal2024compressing",
+      "type": "inproceedings",
+      "original": {
+        "author": "Ajay Jaiswal and Zhe Gan and Xianzhi Du and Bowen Zhang and Zhangyang Wang and Yinfei Yang",
+        "title": "Compressing {LLMs}: The Truth is Rarely Pure and Never Simple",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Ajay Jaiswal and Zhe Gan and Xianzhi Du and Bowen Zhang and Zhangyang Wang and Yinfei Yang",
+        "title": "Compressing {LLMs}: The Truth is Rarely Pure and Never Simple",
+        "booktitle": "International Conference on Learning Representations (ICLR)",
+        "year": "2024"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2310.01382",
+        "https://proceedings.iclr.cc/paper_files/paper/2024/file/9f09f316a3eaf59d9ced5ffaefe97e0f-Paper-Conference.pdf"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "redhat_w4a16",
+      "type": "misc",
+      "original": {
+        "author": "{Red Hat AI}",
+        "title": "{Meta-Llama-3.1-8B-Instruct-quantized.w4a16} model card",
+        "howpublished": "\\url{https://huggingface.co/RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16}",
+        "year": "2026"
+      },
+      "fields": {
+        "author": "{Red Hat AI}",
+        "title": "{Meta-Llama-3.1-8B-Instruct-quantized.w4a16} model card",
+        "howpublished": "\\url{https://huggingface.co/RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16}",
+        "year": "2026"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://huggingface.co/RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "hooker2020bias",
+      "type": "misc",
+      "original": {
+        "author": "Sara Hooker and Nyalleng Moorosi and Gregory Clark and Samy Bengio and Emily Denton",
+        "title": "Characterising Bias in Compressed Models",
+        "year": "2020",
+        "eprint": "2010.03058",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Sara Hooker and Nyalleng Moorosi and Gregory Clark and Samy Bengio and Emily Denton",
+        "title": "Characterising Bias in Compressed Models",
+        "year": "2020",
+        "eprint": "2010.03058",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2010.03058"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2010.03058"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2010.03058"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2010.03058) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "hooker2019forget",
+      "type": "misc",
+      "original": {
+        "author": "Sara Hooker and Aaron Courville and Gregory Clark and Yann Dauphin and Andrea Frome",
+        "title": "What Do Compressed Deep Neural Networks Forget?",
+        "year": "2019",
+        "eprint": "1911.05248",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Sara Hooker and Aaron Courville and Gregory Clark and Yann Dauphin and Andrea Frome",
+        "title": "What Do Compressed Deep Neural Networks Forget?",
+        "year": "2019",
+        "eprint": "1911.05248",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/1911.05248"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/1911.05248"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1911.05248"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (1911.05248) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "hong2024decoding",
+      "type": "inproceedings",
+      "original": {
+        "author": "Junyuan Hong and Jinhao Duan and Chenhui Zhang and Zhangheng Li and Chulin Xie and Kelsey Lieberman and James Diffenderfer and Brian Bartoldson and Ajay Jaiswal and Kaidi Xu and Bhavya Kailkhura and Dan Hendrycks and Dawn Song and Zhangyang Wang and Bo Li",
+        "title": "Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient {LLMs} Under Compression",
+        "booktitle": "Proceedings of the 41st International Conference on Machine Learning (ICML)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Junyuan Hong and Jinhao Duan and Chenhui Zhang and Zhangheng Li and Chulin Xie and Kelsey Lieberman and James Diffenderfer and Brian R. Bartoldson and Ajay Kumar Jaiswal and Kaidi Xu and Bhavya Kailkhura and Dan Hendrycks and Dawn Song and Zhangyang Wang and Bo Li",
+        "title": "Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient {LLMs} Under Compression",
+        "booktitle": "Proceedings of the 41st International Conference on Machine Learning (ICML)",
+        "year": "2024",
+        "pages": "18611--18633",
+        "volume": "235",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "author": {
+          "before": "Junyuan Hong and Jinhao Duan and Chenhui Zhang and Zhangheng Li and Chulin Xie and Kelsey Lieberman and James Diffenderfer and Brian Bartoldson and Ajay Jaiswal and Kaidi Xu and Bhavya Kailkhura and Dan Hendrycks and Dawn Song and Zhangyang Wang and Bo Li",
+          "after": "Junyuan Hong and Jinhao Duan and Chenhui Zhang and Zhangheng Li and Chulin Xie and Kelsey Lieberman and James Diffenderfer and Brian R. Bartoldson and Ajay Kumar Jaiswal and Kaidi Xu and Bhavya Kailkhura and Dan Hendrycks and Dawn Song and Zhangyang Wang and Bo Li"
+        },
+        "pages": {
+          "before": null,
+          "after": "18611--18633"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "235"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v235/hong24a.html"
+      ],
+      "note": "Completed Brian R. Bartoldson and Ajay Kumar Jaiswal from PMLR.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kirsten2025inference",
+      "type": "inproceedings",
+      "original": {
+        "author": "Elisabeth Kirsten and Ivan Habernal and Vedant Nanda and Muhammad Bilal Zafar",
+        "title": "The Impact of Inference Acceleration on Bias of {LLMs}",
+        "booktitle": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)",
+        "year": "2025"
+      },
+      "fields": {
+        "author": "Elisabeth Kirsten and Ivan Habernal and Vedant Nanda and Muhammad Bilal Zafar",
+        "title": "The Impact of Inference Acceleration on Bias of {LLMs}",
+        "booktitle": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+        "year": "2025",
+        "doi": "10.18653/v1/2025.naacl-long.91",
+        "pages": "1834--1853",
+        "url": "https://doi.org/10.18653/v1/2025.naacl-long.91"
+      },
+      "changes": {
+        "booktitle": {
+          "before": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL)",
+          "after": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.91"
+        },
+        "pages": {
+          "before": null,
+          "after": "1834--1853"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.18653/v1/2025.naacl-long.91"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2025.naacl-long.91/"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "marcuzzi2026quantization",
+      "type": "inproceedings",
+      "original": {
+        "author": "Federico Marcuzzi and Xuefei Ning and Roy Schwartz and Iryna Gurevych",
+        "title": "How Quantization Shapes Bias in Large Language Models",
+        "booktitle": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+        "year": "2026",
+        "xverify": "VERIFY author list and pages; https://aclanthology.org/2026.eacl-long.17/"
+      },
+      "fields": {
+        "author": "Federico Marcuzzi and Xuefei Ning and Roy Schwartz and Iryna Gurevych",
+        "title": "How Quantization Shapes Bias in Large Language Models",
+        "booktitle": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)",
+        "year": "2026",
+        "doi": "10.18653/v1/2026.eacl-long.17",
+        "pages": "363--404",
+        "url": "https://doi.org/10.18653/v1/2026.eacl-long.17"
+      },
+      "changes": {
+        "booktitle": {
+          "before": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+          "after": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.eacl-long.17"
+        },
+        "pages": {
+          "before": null,
+          "after": "363--404"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.18653/v1/2026.eacl-long.17"
+        },
+        "xverify": {
+          "before": "VERIFY author list and pages; https://aclanthology.org/2026.eacl-long.17/",
+          "after": null
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2026.eacl-long.17/"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "hua2026uncertainty",
+      "type": "inproceedings",
+      "original": {
+        "author": "Stanley Z. Hua and Sanae Lotfi and Irene Y. Chen",
+        "title": "Uncertainty Drives Social Bias Changes in Quantized Large Language Models",
+        "year": "2026",
+        "eprint": "2602.06181",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Stanley Z. Hua and Sanae Lotfi and Irene Y. Chen",
+        "title": "Investigating Social Bias Changes in Quantized Large Language Models",
+        "year": "2026",
+        "booktitle": "Proceedings of the Third Conference on Language Modeling",
+        "url": "https://openreview.net/forum?id=sr6xTPBZ5b"
+      },
+      "changes": {
+        "archivePrefix": {
+          "before": "arXiv",
+          "after": null
+        },
+        "booktitle": {
+          "before": null,
+          "after": "Proceedings of the Third Conference on Language Modeling"
+        },
+        "eprint": {
+          "before": "2602.06181",
+          "after": null
+        },
+        "title": {
+          "before": "Uncertainty Drives Social Bias Changes in Quantized Large Language Models",
+          "after": "Investigating Social Bias Changes in Quantized Large Language Models"
+        },
+        "url": {
+          "before": null,
+          "after": "https://openreview.net/forum?id=sr6xTPBZ5b"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2602.06181",
+        "https://colm.eventhosts.cc/Conferences/2026/AcceptedPapers"
+      ],
+      "note": "Upgraded arXiv to COLM 2026 and its accepted title (includes Large). arXiv v2 omits Large; conference list and institutional citation agree on the conference title. OpenReview blocks automated retrieval.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "wu2026asymmetric",
+      "type": "misc",
+      "original": {
+        "author": "Yuan Wu and Mairui Li and Lesia Semenova and Chudi Zhong",
+        "title": "The Asymmetric Harms of {LLM} Compression",
+        "year": "2026",
+        "eprint": "2608.19670",
+        "archivePrefix": "arXiv"
+      },
+      "fields": {
+        "author": "Yuan Wu and Mairui Li and Lesia Semenova and Chudi Zhong",
+        "title": "The Asymmetric Harms of {LLM} Compression",
+        "year": "2026",
+        "eprint": "2608.19670",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/abs/2608.19670"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2608.19670"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2608.19670"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": "No formal venue located as of 2026-10-19",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited",
+      "v3_note": "Re-checked live arXiv API (2608.19670) on 2026-11-21: journal_ref=None, doi=None; retained as verified @misc preprint."
+    },
+    {
+      "key": "goncalves2023understanding",
+      "type": "inproceedings",
+      "original": {
+        "author": "Gustavo Gon{\\c{c}}alves and Emma Strubell",
+        "title": "Understanding the Effect of Model Compression on Social Bias in Large Language Models",
+        "booktitle": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Gustavo Gon{\\c{c}}alves and Emma Strubell",
+        "title": "Understanding the Effect of Model Compression on Social Bias in Large Language Models",
+        "booktitle": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+        "year": "2023",
+        "doi": "10.18653/v1/2023.emnlp-main.161",
+        "pages": "2663--2675",
+        "url": "https://doi.org/10.18653/v1/2023.emnlp-main.161"
+      },
+      "changes": {
+        "booktitle": {
+          "before": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "after": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.emnlp-main.161"
+        },
+        "pages": {
+          "before": null,
+          "after": "2663--2675"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.18653/v1/2023.emnlp-main.161"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2023.emnlp-main.161/"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "liu2024confronting",
+      "type": "inproceedings",
+      "original": {
+        "author": "Yanchen Liu and Srishti Gautam and Jiaqi Ma and Himabindu Lakkaraju",
+        "title": "Confronting {LLMs} with Traditional {ML}: Rethinking the Fairness of Large Language Models in Tabular Classifications",
+        "booktitle": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Yanchen Liu and Srishti Gautam and Jiaqi Ma and Himabindu Lakkaraju",
+        "title": "Confronting {LLMs} with Traditional {ML}: Rethinking the Fairness of Large Language Models in Tabular Classifications",
+        "booktitle": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+        "year": "2024",
+        "doi": "10.18653/v1/2024.naacl-long.198",
+        "pages": "3603--3620",
+        "url": "https://doi.org/10.18653/v1/2024.naacl-long.198"
+      },
+      "changes": {
+        "booktitle": {
+          "before": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)",
+          "after": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.naacl-long.198"
+        },
+        "pages": {
+          "before": null,
+          "after": "3603--3620"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.18653/v1/2024.naacl-long.198"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2024.naacl-long.198/"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "hegselmann2023tabllm",
+      "type": "inproceedings",
+      "original": {
+        "author": "Stefan Hegselmann and Alejandro Buendia and Hunter Lang and Monica Agrawal and Xiaoyi Jiang and David Sontag",
+        "title": "{TabLLM}: Few-shot Classification of Tabular Data with Large Language Models",
+        "booktitle": "Proceedings of the 26th International Conference on Artificial Intelligence and Statistics (AISTATS)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Stefan Hegselmann and Alejandro Buendia and Hunter Lang and Monica Agrawal and Xiaoyi Jiang and David Sontag",
+        "title": "{TabLLM}: Few-shot Classification of Tabular Data with Large Language Models",
+        "booktitle": "Proceedings of the 26th International Conference on Artificial Intelligence and Statistics (AISTATS)",
+        "year": "2023",
+        "pages": "5549--5581",
+        "volume": "206",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "5549--5581"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "206"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v206/hegselmann23a.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "bordt2024memorization",
+      "type": "inproceedings",
+      "original": {
+        "author": "Sebastian Bordt and Harsha Nori and Vanessa Rodrigues and Besmira Nushi and Rich Caruana",
+        "title": "Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models",
+        "booktitle": "Conference on Language Modeling (COLM)",
+        "year": "2024",
+        "xverify": "VERIFY"
+      },
+      "fields": {
+        "author": "Sebastian Bordt and Harsha Nori and Vanessa Cristiny Rodrigues Vasconcelos and Besmira Nushi and Rich Caruana",
+        "title": "Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models",
+        "booktitle": "Conference on Language Modeling (COLM)",
+        "year": "2024",
+        "url": "https://openreview.net/forum?id=HLoWN6m4fS"
+      },
+      "changes": {
+        "author": {
+          "before": "Sebastian Bordt and Harsha Nori and Vanessa Rodrigues and Besmira Nushi and Rich Caruana",
+          "after": "Sebastian Bordt and Harsha Nori and Vanessa Cristiny Rodrigues Vasconcelos and Besmira Nushi and Rich Caruana"
+        },
+        "url": {
+          "before": null,
+          "after": "https://openreview.net/forum?id=HLoWN6m4fS"
+        },
+        "xverify": {
+          "before": "VERIFY",
+          "after": null
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2404.06209",
+        "https://github.com/COLM-org/COLM2024/blob/main/AcceptedPapers.html"
+      ],
+      "note": "Full Vanessa Cristiny Rodrigues Vasconcelos name from official accepted-paper list; PDF uses shorter Vanessa Rodrigues. Removed xverify.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "wang2024myanswer",
+      "type": "inproceedings",
+      "original": {
+        "author": "Xinpeng Wang and Bolei Ma and Chengzhi Hu and Leon Weber-Genzel and Paul R{\\\"o}ttger and Frauke Kreuter and Dirk Hovy and Barbara Plank",
+        "title": "``My Answer is {C}'': First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models",
+        "booktitle": "Findings of the Association for Computational Linguistics: ACL 2024",
+        "year": "2024",
+        "xverify": "VERIFY"
+      },
+      "fields": {
+        "author": "Xinpeng Wang and Bolei Ma and Chengzhi Hu and Leon Weber-Genzel and Paul R{\\\"o}ttger and Frauke Kreuter and Dirk Hovy and Barbara Plank",
+        "title": "``My Answer is {C}'': First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models",
+        "booktitle": "Findings of the Association for Computational Linguistics: ACL 2024",
+        "year": "2024",
+        "doi": "10.18653/v1/2024.findings-acl.441",
+        "pages": "7407--7416",
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.441"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.441"
+        },
+        "pages": {
+          "before": null,
+          "after": "7407--7416"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.18653/v1/2024.findings-acl.441"
+        },
+        "xverify": {
+          "before": "VERIFY",
+          "after": null
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://aclanthology.org/2024.findings-acl.441/"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "hardt2016equality",
+      "type": "inproceedings",
+      "original": {
+        "author": "Moritz Hardt and Eric Price and Nathan Srebro",
+        "title": "Equality of Opportunity in Supervised Learning",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2016"
+      },
+      "fields": {
+        "author": "Moritz Hardt and Eric Price and Nathan Srebro",
+        "title": "Equality of Opportunity in Supervised Learning",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2016",
+        "volume": "29",
+        "pages": "3315--3323"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "3315--3323"
+        },
+        "volume": {
+          "before": null,
+          "after": "29"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2016/hash/6a9659feb1216f14f7384ba499518b38-Abstract.html",
+        "https://dblp.org/rec/conf/nips/HardtPNS16.html"
+      ],
+      "note": "Nathan Srebro is the full name; publisher uses Nati. Retained the full name.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "dwork2012awareness",
+      "type": "inproceedings",
+      "original": {
+        "author": "Cynthia Dwork and Moritz Hardt and Toniann Pitassi and Omer Reingold and Richard Zemel",
+        "title": "Fairness through Awareness",
+        "booktitle": "Proceedings of the 3rd Innovations in Theoretical Computer Science Conference (ITCS)",
+        "pages": "214--226",
+        "year": "2012"
+      },
+      "fields": {
+        "author": "Cynthia Dwork and Moritz Hardt and Toniann Pitassi and Omer Reingold and Richard Zemel",
+        "title": "Fairness through Awareness",
+        "booktitle": "Proceedings of the 3rd Innovations in Theoretical Computer Science Conference (ITCS)",
+        "pages": "214--226",
+        "year": "2012",
+        "doi": "10.1145/2090236.2090255",
+        "url": "https://doi.org/10.1145/2090236.2090255"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/2090236.2090255"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/2090236.2090255"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/2090236.2090255"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kusner2017counterfactual",
+      "type": "inproceedings",
+      "original": {
+        "author": "Matt J. Kusner and Joshua Loftus and Chris Russell and Ricardo Silva",
+        "title": "Counterfactual Fairness",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2017"
+      },
+      "fields": {
+        "author": "Matt J. Kusner and Joshua R. Loftus and Chris Russell and Ricardo Silva",
+        "title": "Counterfactual Fairness",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2017",
+        "volume": "30",
+        "pages": "4066--4076"
+      },
+      "changes": {
+        "author": {
+          "before": "Matt J. Kusner and Joshua Loftus and Chris Russell and Ricardo Silva",
+          "after": "Matt J. Kusner and Joshua R. Loftus and Chris Russell and Ricardo Silva"
+        },
+        "pages": {
+          "before": null,
+          "after": "4066--4076"
+        },
+        "volume": {
+          "before": null,
+          "after": "30"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper/2017/hash/a486cd07e4ac3d270571622f4f316ec5-Abstract.html",
+        "https://dblp.org/rec/conf/nips/KusnerLRS17.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kearns2018gerrymandering",
+      "type": "inproceedings",
+      "original": {
+        "author": "Michael Kearns and Seth Neel and Aaron Roth and Zhiwei Steven Wu",
+        "title": "Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness",
+        "booktitle": "Proceedings of the 35th International Conference on Machine Learning (ICML)",
+        "year": "2018"
+      },
+      "fields": {
+        "author": "Michael Kearns and Seth Neel and Aaron Roth and Zhiwei Steven Wu",
+        "title": "Preventing Fairness Gerrymandering: Auditing and Learning for Subgroup Fairness",
+        "booktitle": "Proceedings of the 35th International Conference on Machine Learning (ICML)",
+        "year": "2018",
+        "pages": "2564--2572",
+        "volume": "80",
+        "series": "Proceedings of Machine Learning Research",
+        "publisher": "PMLR"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "2564--2572"
+        },
+        "publisher": {
+          "before": null,
+          "after": "PMLR"
+        },
+        "series": {
+          "before": null,
+          "after": "Proceedings of Machine Learning Research"
+        },
+        "volume": {
+          "before": null,
+          "after": "80"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v80/kearns18a.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "ding2021retiring",
+      "type": "inproceedings",
+      "original": {
+        "author": "Frances Ding and Moritz Hardt and John Miller and Ludwig Schmidt",
+        "title": "Retiring Adult: New Datasets for Fair Machine Learning",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2021"
+      },
+      "fields": {
+        "author": "Frances Ding and Moritz Hardt and John Miller and Ludwig Schmidt",
+        "title": "Retiring Adult: New Datasets for Fair Machine Learning",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)",
+        "year": "2021",
+        "volume": "34",
+        "pages": "6478--6490"
+      },
+      "changes": {
+        "pages": {
+          "before": null,
+          "after": "6478--6490"
+        },
+        "volume": {
+          "before": null,
+          "after": "34"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2021/hash/32e54441e6382a7fbacbbbaf3c450059-Abstract.html"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "kohavi1996adult",
+      "type": "inproceedings",
+      "original": {
+        "author": "Ron Kohavi",
+        "title": "Scaling Up the Accuracy of {Naive-Bayes} Classifiers: A Decision-Tree Hybrid",
+        "booktitle": "Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD)",
+        "pages": "202--207",
+        "year": "1996"
+      },
+      "fields": {
+        "author": "Ron Kohavi",
+        "title": "Scaling Up the Accuracy of {Naive-Bayes} Classifiers: A Decision-Tree Hybrid",
+        "booktitle": "Proceedings of the Second International Conference on Knowledge Discovery and Data Mining (KDD)",
+        "pages": "202--207",
+        "year": "1996",
+        "url": "https://cdn.aaai.org/KDD/1996/KDD96-033.pdf"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://cdn.aaai.org/KDD/1996/KDD96-033.pdf"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://cdn.aaai.org/KDD/1996/KDD96-033.pdf"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "angwin2016machinebias",
+      "type": "misc",
+      "original": {
+        "author": "Julia Angwin and Jeff Larson and Surya Mattu and Lauren Kirchner",
+        "title": "Machine Bias",
+        "howpublished": "ProPublica",
+        "year": "2016",
+        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      },
+      "fields": {
+        "author": "Julia Angwin and Jeff Larson and Surya Mattu and Lauren Kirchner",
+        "title": "Machine Bias",
+        "howpublished": "ProPublica",
+        "year": "2016",
+        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      },
+      "changes": {},
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "chen2024fairnesstesting",
+      "type": "article",
+      "original": {
+        "author": "Zhenpeng Chen and Jie M. Zhang and Max Hort and Mark Harman and Federica Sarro",
+        "title": "Fairness Testing: A Comprehensive Survey and Analysis of Trends",
+        "journal": "ACM Transactions on Software Engineering and Methodology",
+        "volume": "33",
+        "number": "5",
+        "year": "2024"
+      },
+      "fields": {
+        "author": "Zhenpeng Chen and Jie M. Zhang and Max Hort and Mark Harman and Federica Sarro",
+        "title": "Fairness Testing: A Comprehensive Survey and Analysis of Trends",
+        "journal": "ACM Transactions on Software Engineering and Methodology",
+        "volume": "33",
+        "number": "5",
+        "year": "2024",
+        "doi": "10.1145/3652155",
+        "articleno": "137",
+        "numpages": "59",
+        "pages": "1--59",
+        "url": "https://doi.org/10.1145/3652155"
+      },
+      "changes": {
+        "articleno": {
+          "before": null,
+          "after": "137"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.1145/3652155"
+        },
+        "numpages": {
+          "before": null,
+          "after": "59"
+        },
+        "pages": {
+          "before": null,
+          "after": "1--59"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3652155"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3652155"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "galhotra2017themis",
+      "type": "inproceedings",
+      "original": {
+        "author": "Sainyam Galhotra and Yuriy Brun and Alexandra Meliou",
+        "title": "Fairness Testing: Testing Software for Discrimination",
+        "booktitle": "Proceedings of the 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "498--510",
+        "year": "2017"
+      },
+      "fields": {
+        "author": "Sainyam Galhotra and Yuriy Brun and Alexandra Meliou",
+        "title": "Fairness Testing: Testing Software for Discrimination",
+        "booktitle": "Proceedings of the 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "498--510",
+        "year": "2017",
+        "doi": "10.1145/3106237.3106277",
+        "url": "https://doi.org/10.1145/3106237.3106277"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3106237.3106277"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3106237.3106277"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3106237.3106277"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "udeshi2018aequitas",
+      "type": "inproceedings",
+      "original": {
+        "author": "Sakshi Udeshi and Pryanshu Arora and Sudipta Chattopadhyay",
+        "title": "Automated Directed Fairness Testing",
+        "booktitle": "Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering (ASE)",
+        "pages": "98--108",
+        "year": "2018"
+      },
+      "fields": {
+        "author": "Sakshi Udeshi and Pryanshu Arora and Sudipta Chattopadhyay",
+        "title": "Automated Directed Fairness Testing",
+        "booktitle": "Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering (ASE)",
+        "pages": "98--108",
+        "year": "2018",
+        "doi": "10.1145/3238147.3238165",
+        "url": "https://doi.org/10.1145/3238147.3238165"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3238147.3238165"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3238147.3238165"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3238147.3238165"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "zhang2020adf",
+      "type": "inproceedings",
+      "original": {
+        "author": "Peixin Zhang and Jingyi Wang and Jun Sun and Guoliang Dong and Xinyu Wang and Xingen Wang and Jin Song Dong and Ting Dai",
+        "title": "White-box Fairness Testing through Adversarial Sampling",
+        "booktitle": "Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering (ICSE)",
+        "pages": "949--960",
+        "year": "2020"
+      },
+      "fields": {
+        "author": "Peixin Zhang and Jingyi Wang and Jun Sun and Guoliang Dong and Xinyu Wang and Xingen Wang and Jin Song Dong and Ting Dai",
+        "title": "White-box Fairness Testing through Adversarial Sampling",
+        "booktitle": "Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering (ICSE)",
+        "pages": "949--960",
+        "year": "2020",
+        "doi": "10.1145/3377811.3380331",
+        "url": "https://doi.org/10.1145/3377811.3380331"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3377811.3380331"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3377811.3380331"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3377811.3380331"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "chakraborty2021bias",
+      "type": "inproceedings",
+      "original": {
+        "author": "Joymallya Chakraborty and Suvodeep Majumder and Tim Menzies",
+        "title": "Bias in Machine Learning Software: Why? How? What to Do?",
+        "booktitle": "Proceedings of the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "429--440",
+        "year": "2021"
+      },
+      "fields": {
+        "author": "Joymallya Chakraborty and Suvodeep Majumder and Tim Menzies",
+        "title": "Bias in Machine Learning Software: Why? How? What to Do?",
+        "booktitle": "Proceedings of the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "429--440",
+        "year": "2021",
+        "doi": "10.1145/3468264.3468537",
+        "url": "https://doi.org/10.1145/3468264.3468537"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3468264.3468537"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3468264.3468537"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3468264.3468537"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "biswas2020crowd",
+      "type": "inproceedings",
+      "original": {
+        "author": "Sumon Biswas and Hridesh Rajan",
+        "title": "Do the Machine Learning Models on a Crowd Sourced Platform Exhibit Bias? An Empirical Study on Model Fairness",
+        "booktitle": "Proceedings of the 28th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "642--653",
+        "year": "2020"
+      },
+      "fields": {
+        "author": "Sumon Biswas and Hridesh Rajan",
+        "title": "Do the Machine Learning Models on a Crowd Sourced Platform Exhibit Bias? An Empirical Study on Model Fairness",
+        "booktitle": "Proceedings of the 28th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "pages": "642--653",
+        "year": "2020",
+        "doi": "10.1145/3368089.3409704",
+        "url": "https://doi.org/10.1145/3368089.3409704"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3368089.3409704"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3368089.3409704"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3368089.3409704"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "wan2023biasasker",
+      "type": "inproceedings",
+      "original": {
+        "author": "Yuxuan Wan and Wenxuan Wang and Pinjia He and Jiazhen Gu and Haonan Bai and Michael R. Lyu",
+        "title": "{BiasAsker}: Measuring the Bias in Conversational {AI} System",
+        "booktitle": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "year": "2023"
+      },
+      "fields": {
+        "author": "Yuxuan Wan and Wenxuan Wang and Pinjia He and Jiazhen Gu and Haonan Bai and Michael R. Lyu",
+        "title": "{BiasAsker}: Measuring the Bias in Conversational {AI} System",
+        "booktitle": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "year": "2023",
+        "doi": "10.1145/3611643.3616310",
+        "pages": "515--527",
+        "url": "https://doi.org/10.1145/3611643.3616310"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1145/3611643.3616310"
+        },
+        "pages": {
+          "before": null,
+          "after": "515--527"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3611643.3616310"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3611643.3616310"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "xie2019diffchaser",
+      "type": "inproceedings",
+      "original": {
+        "author": "Xiaofei Xie and Lei Ma and Haijun Wang and Yuekang Li and Yang Liu and Xiaohong Li",
+        "title": "{DiffChaser}: Detecting Disagreements for Deep Neural Networks",
+        "booktitle": "Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI)",
+        "pages": "5772--5778",
+        "year": "2019"
+      },
+      "fields": {
+        "author": "Xiaofei Xie and Lei Ma and Haijun Wang and Yuekang Li and Yang Liu and Xiaohong Li",
+        "title": "{DiffChaser}: Detecting Disagreements for Deep Neural Networks",
+        "booktitle": "Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI)",
+        "pages": "5772--5778",
+        "year": "2019",
+        "doi": "10.24963/ijcai.2019/800",
+        "url": "https://doi.org/10.24963/ijcai.2019/800"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.24963/ijcai.2019/800"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.24963/ijcai.2019/800"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.24963/ijcai.2019/800"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "tian2023dflare",
+      "type": "article",
+      "original": {
+        "author": "Yongqiang Tian and Wuqi Zhang and Ming Wen and Shing-Chi Cheung and Chengnian Sun and Shiqing Ma and Yu Jiang",
+        "title": "Finding Deviated Behaviors of the Compressed {DNN} Models for Image Classifications",
+        "journal": "ACM Transactions on Software Engineering and Methodology",
+        "volume": "32",
+        "number": "5",
+        "year": "2023",
+        "xverify": "VERIFY"
+      },
+      "fields": {
+        "author": "Yongqiang Tian and Wuqi Zhang and Ming Wen and Shing-Chi Cheung and Chengnian Sun and Shiqing Ma and Yu Jiang",
+        "title": "Finding Deviated Behaviors of the Compressed {DNN} Models for Image Classifications",
+        "journal": "ACM Transactions on Software Engineering and Methodology",
+        "volume": "32",
+        "number": "5",
+        "year": "2023",
+        "doi": "10.1145/3583564",
+        "articleno": "128",
+        "numpages": "32",
+        "pages": "1--32",
+        "url": "https://doi.org/10.1145/3583564"
+      },
+      "changes": {
+        "articleno": {
+          "before": null,
+          "after": "128"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.1145/3583564"
+        },
+        "numpages": {
+          "before": null,
+          "after": "32"
+        },
+        "pages": {
+          "before": null,
+          "after": "1--32"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1145/3583564"
+        },
+        "xverify": {
+          "before": "VERIFY",
+          "after": null
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3583564"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "yan2021positive",
+      "type": "inproceedings",
+      "original": {
+        "author": "Sijie Yan and Yuanjun Xiong and Kaustav Kundu and Shuo Yang and Siqi Deng and Meng Wang and Wei Xia and Stefano Soatto",
+        "title": "Positive-Congruent Training: Towards Regression-Free Model Updates",
+        "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "pages": "14299--14308",
+        "year": "2021"
+      },
+      "fields": {
+        "author": "Sijie Yan and Yuanjun Xiong and Kaustav Kundu and Shuo Yang and Siqi Deng and Meng Wang and Wei Xia and Stefano Soatto",
+        "title": "Positive-Congruent Training: Towards Regression-Free Model Updates",
+        "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "pages": "14299--14308",
+        "year": "2021",
+        "doi": "10.1109/CVPR46437.2021.01407",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/html/Yan_Positive-Congruent_Training_Towards_Regression-Free_Model_Updates_CVPR_2021_paper.html"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/CVPR46437.2021.01407"
+        },
+        "url": {
+          "before": null,
+          "after": "https://openaccess.thecvf.com/content/CVPR2021/html/Yan_Positive-Congruent_Training_Towards_Regression-Free_Model_Updates_CVPR_2021_paper.html"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2021/html/Yan_Positive-Congruent_Training_Towards_Regression-Free_Model_Updates_CVPR_2021_paper.html",
+        "https://doi.org/10.1109/cvpr46437.2021.01407"
+      ],
+      "note": "Retained CVF open-access pages 14299–14308; IEEE DOI deposit instead lists 14294–14303. Same title/authors, recorded as a publisher pagination discrepancy.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "segura2016metamorphic",
+      "type": "article",
+      "original": {
+        "author": "Sergio Segura and Gordon Fraser and Ana B. Sanchez and Antonio Ruiz-Cort{\\'e}s",
+        "title": "A Survey on Metamorphic Testing",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "42",
+        "number": "9",
+        "pages": "805--824",
+        "year": "2016"
+      },
+      "fields": {
+        "author": "Sergio Segura and Gordon Fraser and Ana B. Sanchez and Antonio Ruiz-Cort{\\'e}s",
+        "title": "A Survey on Metamorphic Testing",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "42",
+        "number": "9",
+        "pages": "805--824",
+        "year": "2016",
+        "doi": "10.1109/TSE.2016.2532875",
+        "url": "https://doi.org/10.1109/TSE.2016.2532875"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/TSE.2016.2532875"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1109/TSE.2016.2532875"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1109/tse.2016.2532875"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "barr2015oracle",
+      "type": "article",
+      "original": {
+        "author": "Earl T. Barr and Mark Harman and Phil McMinn and Muzammil Shahbaz and Shin Yoo",
+        "title": "The Oracle Problem in Software Testing: A Survey",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "41",
+        "number": "5",
+        "pages": "507--525",
+        "year": "2015"
+      },
+      "fields": {
+        "author": "Earl T. Barr and Mark Harman and Phil McMinn and Muzammil Shahbaz and Shin Yoo",
+        "title": "The Oracle Problem in Software Testing: A Survey",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "41",
+        "number": "5",
+        "pages": "507--525",
+        "year": "2015",
+        "doi": "10.1109/TSE.2014.2372785",
+        "url": "https://doi.org/10.1109/TSE.2014.2372785"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/TSE.2014.2372785"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1109/TSE.2014.2372785"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1109/tse.2014.2372785"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "zhang2022mltesting",
+      "type": "article",
+      "original": {
+        "author": "Jie M. Zhang and Mark Harman and Lei Ma and Yang Liu",
+        "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "48",
+        "number": "1",
+        "pages": "1--36",
+        "year": "2022"
+      },
+      "fields": {
+        "author": "Jie M. Zhang and Mark Harman and Lei Ma and Yang Liu",
+        "title": "Machine Learning Testing: Survey, Landscapes and Horizons",
+        "journal": "IEEE Transactions on Software Engineering",
+        "volume": "48",
+        "number": "1",
+        "pages": "1--36",
+        "year": "2022",
+        "doi": "10.1109/TSE.2019.2962027",
+        "url": "https://doi.org/10.1109/TSE.2019.2962027"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1109/TSE.2019.2962027"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1109/TSE.2019.2962027"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1109/tse.2019.2962027"
+      ],
+      "note": "No content mismatch; completed missing bibliographic locators.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "efron1993bootstrap",
+      "type": "book",
+      "original": {
+        "author": "Bradley Efron and Robert J. Tibshirani",
+        "title": "An Introduction to the Bootstrap",
+        "publisher": "Chapman and Hall/CRC",
+        "year": "1993"
+      },
+      "fields": {
+        "author": "Bradley Efron and Robert J. Tibshirani",
+        "title": "An Introduction to the Bootstrap",
+        "publisher": "Chapman and Hall/CRC",
+        "year": "1993",
+        "doi": "10.1201/9780429246593",
+        "url": "https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1201/9780429246593"
+        },
+        "url": {
+          "before": null,
+          "after": "https://www.routledge.com/An-Introduction-to-the-Bootstrap/Efron-Tibshirani/p/book/9780412042317"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1201/9780429246593",
+        "https://www.routledge.com/Chapman--HallCRC-Monographs-on-Statistics-and-Applied-Probability/book-series/CHMONSTAAPP?a=1&pg=9"
+      ],
+      "note": "Retained original 1993 print year (publisher series catalogue); DOI deposit dates the later digital/reprint record 1994-05-15.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "holm1979",
+      "type": "article",
+      "original": {
+        "author": "Sture Holm",
+        "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+        "journal": "Scandinavian Journal of Statistics",
+        "volume": "6",
+        "number": "2",
+        "pages": "65--70",
+        "year": "1979"
+      },
+      "fields": {
+        "author": "Sture Holm",
+        "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+        "journal": "Scandinavian Journal of Statistics",
+        "volume": "6",
+        "number": "2",
+        "pages": "65--70",
+        "year": "1979",
+        "url": "https://www.jstor.org/stable/4615733"
+      },
+      "changes": {
+        "url": {
+          "before": null,
+          "after": "https://www.jstor.org/stable/4615733"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf"
+      ],
+      "note": "No DOI added: 10.2307/4615733 is not registered in the queried DOI agency (404); use the actual JSTOR stable URL.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "arcuri2014practical",
+      "type": "article",
+      "original": {
+        "author": "Andrea Arcuri and Lionel Briand",
+        "title": "A Hitchhiker's Guide to Statistical Tests for Assessing Randomized Algorithms in Software Engineering",
+        "journal": "Software Testing, Verification and Reliability",
+        "volume": "24",
+        "number": "3",
+        "pages": "219--250",
+        "year": "2014"
+      },
+      "fields": {
+        "author": "Andrea Arcuri and Lionel Briand",
+        "title": "A Hitchhiker's Guide to Statistical Tests for Assessing Randomized Algorithms in Software Engineering",
+        "journal": "Software Testing, Verification and Reliability",
+        "volume": "24",
+        "number": "3",
+        "pages": "219--250",
+        "year": "2014",
+        "doi": "10.1002/stvr.1486",
+        "url": "https://doi.org/10.1002/stvr.1486"
+      },
+      "changes": {
+        "doi": {
+          "before": null,
+          "after": "10.1002/stvr.1486"
+        },
+        "url": {
+          "before": null,
+          "after": "https://doi.org/10.1002/stvr.1486"
+        }
+      },
+      "checked": [
+        "author full names/order",
+        "title",
+        "venue",
+        "year",
+        "pages or no assigned pagination",
+        "DOI or no registered proceedings DOI"
+      ],
+      "sources": [
+        "https://doi.org/10.1002/stvr.1486"
+      ],
+      "note": "Retained issue year 2014; DOI first-online date is 2012.",
+      "formal_version_search": null,
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_inherited"
+    },
+    {
+      "key": "gemma2024gemma2",
+      "type": "misc",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://export.arxiv.org/api/query?id_list=2408.00118",
+        "https://arxiv.org/bibtex/2408.00118"
+      ],
+      "note": "Primary arXiv metadata & official BibTeX export; LaTeX-escaped UTF-8 accents in contributor names; no journal_ref/proceedings DOI as of 2026-11-21."
+    },
+    {
+      "key": "westfall1993",
+      "type": "book",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://openlibrary.org/isbn/0471557617.json"
+      ],
+      "note": "Verified via OpenLibrary ISBN 0471557617 (978-0-471-55761-6): Peter H. Westfall, S. Stanley Young; Wiley-Interscience / John Wiley & Sons, New York, 1993, 340 pp."
+    },
+    {
+      "key": "romano2005jasa",
+      "type": "article",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1198/016214504000000539"
+      ],
+      "note": "Verified via official DOI content negotiation (application/x-bibtex): JASA Vol. 100, No. 469, pp. 94-108, 2005."
+    },
+    {
+      "key": "romano2005econ",
+      "type": "article",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1111/j.1468-0262.2005.00615.x"
+      ],
+      "note": "Verified via official DOI content negotiation (application/x-bibtex): Econometrica Vol. 73, No. 4, pp. 1237-1282, 2005."
+    },
+    {
+      "key": "freedman1983",
+      "type": "article",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1080/07350015.1983.10509354"
+      ],
+      "note": "Verified via official DOI content negotiation (application/x-bibtex): JBES Vol. 1, No. 4, pp. 292-298, 1983."
+    },
+    {
+      "key": "grabisch1999",
+      "type": "article",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1007/s001820050125"
+      ],
+      "note": "Verified via official DOI content negotiation (application/x-bibtex): IJGT Vol. 28, No. 4, pp. 547-565, 1999."
+    },
+    {
+      "key": "fumagalli2023shapiq",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-21",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/264f2e10479c9370972847e96107db7f-Abstract-Conference.html"
+      ],
+      "note": "Verified via official NeurIPS 2023 proceedings BibTeX export: Vol. 36, pp. 11515-11551, DOI 10.52202/075280-0508."
+    },
+    {
+      "key": "calders2009building",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-25",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1109/ICDMW.2009.83"
+      ],
+      "note": "Verified via IEEE ICDMW 2009 proceedings metadata (DOI 10.1109/ICDMW.2009.83): Toon Calders, Faisal Kamiran, Mykola Pechenizkiy, Building Classifiers with Independency Constraints, pp. 13-18, 2009."
+    },
+    {
+      "key": "shorrocks2013decomposition",
+      "type": "article",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1007/s10888-011-9214-z"
+      ],
+      "note": "Verified via Springer Journal of Economic Inequality Vol. 11, No. 1, pp. 99-126, 2013 (DOI 10.1007/s10888-011-9214-z): Anthony F. Shorrocks."
+    },
+    {
+      "key": "oaxaca1973male",
+      "type": "article",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.2307/2525981"
+      ],
+      "note": "Verified via International Economic Review Vol. 14, No. 3, pp. 693-709, 1973 (DOI 10.2307/2525981): Ronald Oaxaca."
+    },
+    {
+      "key": "box2005statistics",
+      "type": "book",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://isbnsearch.org/isbn/9780471718130"
+      ],
+      "note": "Verified 2nd edition (2005), Wiley-Interscience, Hoboken, NJ, ISBN 978-0-471-71813-0: George E. P. Box, J. Stuart Hunter, William G. Hunter."
+    },
+    {
+      "key": "lundberg2020fairness",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://scottlundberg.com/"
+      ],
+      "note": "Verified Fair & Responsible AI Workshop at CHI 2020 presentation/extended abstract: Scott M. Lundberg, Explaining Quantitative Measures of Fairness."
+    },
+    {
+      "key": "begley2020explainability",
+      "type": "misc",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://arxiv.org/abs/2010.07389"
+      ],
+      "note": "Verified via primary arXiv:2010.07389 metadata: Tom Begley, Tobias Schwedes, Christopher Frye, Ilya Feige (2020)."
+    },
+    {
+      "key": "miroshnikov2022wasserstein",
+      "type": "article",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1007/s10994-022-06213-9"
+      ],
+      "note": "Verified via Springer Machine Learning Vol. 111, No. 9, pp. 3307-3357, 2022 (DOI 10.1007/s10994-022-06213-9): Alexey Miroshnikov, Konstandinos Kotsiopoulos, Ryan Franks, Arjun Ravi Kannan."
+    },
+    {
+      "key": "datta2017proxy",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1145/3133956.3134097"
+      ],
+      "note": "Verified via ACM CCS 2017 proceedings (DOI 10.1145/3133956.3134097), pp. 1193-1210: Anupam Datta, Matt Fredrikson, Gihyuk Ko, Piotr Mardziel, Shayak Sen."
+    },
+    {
+      "key": "kilbertus2017avoiding",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://proceedings.neurips.cc/paper/2017/hash/f5f8590cd58a54e94377e6ae2eded4d9-Abstract.html"
+      ],
+      "note": "Verified via NeurIPS 2017 proceedings Vol. 30, pp. 656-666: Niki Kilbertus, Mateo Rojas-Carulla, Giambattista Parascandolo, Moritz Hardt, Dominik Janzing, Bernhard Scholkopf."
+    },
+    {
+      "key": "bansal2019updates",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1609/aaai.v33i01.33012429"
+      ],
+      "note": "Verified via AAAI 2019 proceedings Vol. 33, pp. 2429-2437 (DOI 10.1609/aaai.v33i01.33012429): Gagan Bansal, Besmira Nushi, Ece Kamar, Daniel S. Weld, Walter S. Lasecki, Eric Horvitz."
+    },
+    {
+      "key": "srivastava2020empirical",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-26",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1145/3394486.3403119"
+      ],
+      "note": "Verified via ACM KDD 2020 proceedings, pp. 3272-3280 (DOI 10.1145/3394486.3403119): Megha Srivastava, Besmira Nushi, Ece Kamar, Shital Shah, Eric Horvitz."
+    },
+    {
+      "key": "zhang2021efficient",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1145/3460319.3464820"
+      ],
+      "note": "Verified via ACM ISSTA 2021 proceedings, pp. 103-114 (DOI 10.1145/3460319.3464820): Lingfeng Zhang, Yueling Zhang, Min Zhang."
+    },
+    {
+      "key": "nagel2021whitepaper",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://arxiv.org/abs/2106.08295"
+      ],
+      "note": "Verified via primary arXiv:2106.08295 metadata: Markus Nagel, Marios Fournarakis, Rana Ali Amjad, Yelysei Bondarenko, Mart van Baalen, Tijmen Blankevoort (2021)."
+    },
+    {
+      "key": "han2015learning",
+      "type": "inproceedings",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://proceedings.neurips.cc/paper/2015/hash/ae45fb56f45cc06d8bc504a39b4b0ef9-Abstract.html"
+      ],
+      "note": "Verified via NeurIPS 2015 proceedings Vol. 28, pp. 1135-1143: Song Han, Jeff Pool, John Tran, William J. Dally."
+    },
+    {
+      "key": "gguf2023spec",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md"
+      ],
+      "note": "Verified official GGUF File Format Specification in ggml-org/ggml repository."
+    },
+    {
+      "key": "qwen25_awq",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-AWQ",
+        "artifacts/official_variant_sources.json (rev b25037543e9394b818fdfca67ab2a00ecc7dd641)"
+      ],
+      "note": "Verified official Qwen2.5-7B-Instruct-AWQ Hugging Face repository matching Q.off.awq in official_variant_sources.json."
+    },
+    {
+      "key": "qwen25_gptq4",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4",
+        "artifacts/official_variant_sources.json (rev e9c932ac1893a49ae0fc497ad6e1e86e2e39af20)"
+      ],
+      "note": "Verified official Qwen2.5-7B-Instruct-GPTQ-Int4 Hugging Face repository matching Q.off.gptq4 in official_variant_sources.json."
+    },
+    {
+      "key": "gemma2_w8a8",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://huggingface.co/RedHatAI/gemma-2-9b-it-quantized.w8a8",
+        "r1:configs/r1/r1_model_sources.json (rev 2565813fb4313f4b1deef04d028f7452c889c194)"
+      ],
+      "note": "Verified official RedHatAI/gemma-2-9b-it-quantized.w8a8 Hugging Face repository matching G.off.w8a8 in r1_model_sources.json."
+    },
+    {
+      "key": "gemma2_fp8",
+      "type": "misc",
+      "v3_audit_date": "2026-11-27",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://huggingface.co/RedHatAI/gemma-2-9b-it-FP8",
+        "r1:configs/r1/r1_model_sources.json (rev 702a3fb558bc9751e65f23fd86c8707bdb72bce2)"
+      ],
+      "note": "Verified official RedHatAI/gemma-2-9b-it-FP8 Hugging Face repository matching G.off.fp8 / G.off.fp8.q256 in r1_model_sources.json."
+    },
+    {
+      "key": "li2026roleplay",
+      "type": "article",
+      "v3_audit_date": "2026-11-30",
+      "v3_status": "verified_primary_new",
+      "sources": [
+        "https://doi.org/10.1145/3808106",
+        "https://api.crossref.org/works/10.1145/3808106"
+      ],
+      "note": "Verified via ACM Crossref publisher deposit (DOI 10.1145/3808106): Xinyue Li, Zhenpeng Chen, Jie M. Zhang, Ying Xiao, Tianlin Li, Weisong Sun, Yang Liu, Yiling Lou, Xuanzhe Liu; Proceedings of the ACM on Software Engineering (Proc. ACM Softw. Eng.), Vol. 3, Issue FSE, pp. 2211-2234, June 2026 (ISSN 2994-970X)."
+    }
+  ]
+}

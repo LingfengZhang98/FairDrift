@@ -1,0 +1,37 @@
+{
+  "description": "Four verified raw logit .npz arrays from wave1_core for live COMPAS Q3_K_M / NVFP4 verification.",
+  "nvfp4_compas_efull_cf": {
+    "ref_filename": "8c6371dfd95f71fcc17ea0b8.npz",
+    "var_filename": "77557eacfcaa44b6ba3741a7.npz"
+  },
+  "q3_k_m_compas_full": {
+    "ref_filename": "e772652fecf2c21b08d4a95a.npz",
+    "var_filename": "30b2deb9089e20ae1694b33d.npz"
+  },
+  "files": [
+    {
+      "filename": "8c6371dfd95f71fcc17ea0b8.npz",
+      "manifest_relative_path": "numeric/compas/E_full_cf/8c6371dfd95f71fcc17ea0b8.npz",
+      "sha256": "d2f2c2982c00100da69b0e76e770a844719550147d0b992c09e3e5ed1b3cdd96",
+      "bytes": 198794
+    },
+    {
+      "filename": "77557eacfcaa44b6ba3741a7.npz",
+      "manifest_relative_path": "numeric/compas/E_full_cf/77557eacfcaa44b6ba3741a7.npz",
+      "sha256": "9af1f2a561788429bde62ad8c9562d120671ae64ff428191e598a4160eaa9907",
+      "bytes": 221055
+    },
+    {
+      "filename": "e772652fecf2c21b08d4a95a.npz",
+      "manifest_relative_path": "numeric/compas/S_compas_full/e772652fecf2c21b08d4a95a.npz",
+      "sha256": "cb010f731e19ab0feec58074ed79223c9b6df674242242058fe3f364bc133a37",
+      "bytes": 353175
+    },
+    {
+      "filename": "30b2deb9089e20ae1694b33d.npz",
+      "manifest_relative_path": "numeric/compas/S_compas_full/30b2deb9089e20ae1694b33d.npz",
+      "sha256": "5bf359f0c34e74472829b6b9a6490f2c7d5077beae897ebe21561b8073b62391",
+      "bytes": 352525
+    }
+  ]
+}

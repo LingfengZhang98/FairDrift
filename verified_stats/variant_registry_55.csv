@@ -1,0 +1,56 @@
+internal_id,display_name,family,category,provenance,stack,reference_id,n_datasets,adult_status,compas_status,acs_status
+G.off.fp8,"Gemma-2-9B FP8 (q=224, excl.)",Gemma-2-9B,Weight-Act. Quant.,Official,vLLM,G.ref,2,Excl.,Excl.,--
+G.off.fp8.q256,Gemma-2-9B FP8 (q=256),Gemma-2-9B,Weight-Act. Quant.,Official,vLLM,G.ref,2,-0.42pp (Pass),+0.32pp (Pass),--
+G.off.w4a16,Gemma-2-9B W4A16,Gemma-2-9B,Weight-Only Quant.,Official,vLLM,G.ref,2,-1.24pp (Fail),-2.68pp (Fail),--
+G.off.w8a8,Gemma-2-9B W8A8,Gemma-2-9B,Weight-Act. Quant.,Official,vLLM,G.ref,2,-0.84pp (Pass),-0.69pp (Pass),--
+L.awq.w3g128.s0.fake,Llama-3.1-8B AWQ W3g128 (sim.),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref.vllm.awq_inv0,2,-11.38pp (Fail),-10.25pp (Fail),--
+L.awq.w4g128.s0,Llama-3.1-8B AWQ W4g128 (s0),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref.vllm.awq_inv0,2,-3.79pp (Fail),-0.83pp (Pass),--
+L.awq.w4g128.s1,Llama-3.1-8B AWQ W4g128 (s1),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-2.24pp (Fail),+0.14pp (Pass),--
+L.awq.w4g128.s2,Llama-3.1-8B AWQ W4g128 (s2),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-1.92pp (Fail),-1.02pp (Fail),--
+L.gguf.q2_k,Llama-3.1-8B GGUF Q2_K,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,2,-4.49pp (Fail),Collapsed,--
+L.gguf.q3_k_m,Llama-3.1-8B GGUF Q3_K_M,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,3,-3.53pp (Fail),-0.42pp (Pass),-3.74pp (Fail)
+L.gguf.q4_k_m,Llama-3.1-8B GGUF Q4_K_M,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,2,-0.49pp (Pass),+1.02pp (Pass),--
+L.gguf.q5_k_m,Llama-3.1-8B GGUF Q5_K_M,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,2,-0.49pp (Pass),+0.65pp (Pass),--
+L.gguf.q6_k,Llama-3.1-8B GGUF Q6_K,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,2,-0.43pp (Pass),-0.05pp (Pass),--
+L.gguf.q8_0,Llama-3.1-8B GGUF Q8_0,Llama-3.1-8B,Weight-Only Quant.,Local,llama.cpp,L.gguf.f16,2,+0.08pp (Pass),+0.32pp (Pass),--
+L.gptq.w3g128.s0,Llama-3.1-8B GPTQ W3g128 (s0),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-12.19pp (Fail),--,-5.42pp (Fail)
+L.gptq.w4g128.s0,Llama-3.1-8B GPTQ W4g128 (s0),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,3,+2.18pp (Pass),-0.14pp (Pass),+1.50pp (Pass)
+L.gptq.w4g128.s1,Llama-3.1-8B GPTQ W4g128 (s1),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,+1.19pp (Pass),+0.18pp (Pass),--
+L.gptq.w4g128.s2,Llama-3.1-8B GPTQ W4g128 (s2),Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,+1.89pp (Pass),+1.02pp (Pass),--
+L.off.awq4,Llama-3.1-8B Official AWQ-INT4,Llama-3.1-8B,Weight-Only Quant.,Official,vLLM,L.ref.vllm.awq_inv0,3,-0.73pp (Pass),+1.06pp (Pass),0.00pp (Pass)
+L.off.fp8dyn,Llama-3.1-8B Official FP8-Dynamic,Llama-3.1-8B,Weight-Act. Quant.,Official,vLLM,L.ref,3,+0.42pp (Pass),-0.14pp (Pass),+0.25pp (Pass)
+L.off.gptq4,Llama-3.1-8B Official GPTQ-INT4,Llama-3.1-8B,Weight-Only Quant.,Official,vLLM,L.ref,2,-0.81pp (Pass),+1.15pp (Pass),--
+L.off.nf4,Llama-3.1-8B Official NF4,Llama-3.1-8B,Weight-Only Quant.,Official,HF/bnb,L.ref.hf.bnb0502,2,-2.04pp (Fail),-0.32pp (Pass),--
+L.off.nvfp4,Llama-3.1-8B Official NVFP4,Llama-3.1-8B,Weight-Act. Quant.,Official,vLLM,L.ref.vllm.nvfp4_bf16kv,2,-1.36pp (Fail),-0.88pp (Pass),--
+L.off.w4a16,Llama-3.1-8B Official W4A16,Llama-3.1-8B,Weight-Only Quant.,Official,vLLM,L.ref,3,-0.93pp (Pass),+0.37pp (Pass),-2.17pp (Fail)
+L.off.w8a8,Llama-3.1-8B Official W8A8,Llama-3.1-8B,Weight-Act. Quant.,Official,vLLM,L.ref.vllm.w8a8_triton,2,+0.74pp (Pass),-0.32pp (Pass),--
+L.prune.mag50,Llama-3.1-8B Magnitude 50%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,1,Collapsed,--,--
+L.prune.sgpt2of4.s0,Llama-3.1-8B SparseGPT 2:4,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,-0.67pp (Pass),Collapsed,--
+L.prune.sgpt50.s0,Llama-3.1-8B SparseGPT 50%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,1,-19.33pp (Fail),--,--
+L.prune.wanda2of4.s0,Llama-3.1-8B Wanda 2:4,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,1,Collapsed,--,--
+L.prune.wanda2of4.s0.ct_sparse24,Llama-3.1-8B Wanda 2:4 (2:4 kernel),Llama-3.1-8B,Pruning,Local,vLLM,L.ref,1,Collapsed,--,--
+L.prune.wanda30.s0,Llama-3.1-8B Wanda 30%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,-8.03pp (Fail),-0.05pp (Pass),--
+L.prune.wanda40.s0,Llama-3.1-8B Wanda 40% (s0),Llama-3.1-8B,Pruning,Local,vLLM,L.ref,3,-11.61pp (Fail),-1.66pp (Fail),-6.23pp (Fail)
+L.prune.wanda40.s1,Llama-3.1-8B Wanda 40% (s1),Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,-10.43pp (Fail),-0.79pp (Pass),--
+L.prune.wanda40.s2,Llama-3.1-8B Wanda 40% (s2),Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,-8.61pp (Fail),-1.57pp (Fail),--
+L.prune.wanda50.s0,Llama-3.1-8B Wanda 50%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,1,-13.27pp (Fail),--,--
+L.prune.wanda60.s0,Llama-3.1-8B Wanda 60%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,Collapsed,Collapsed,--
+L.prune.wanda70.s0,Llama-3.1-8B Wanda 70%,Llama-3.1-8B,Pruning,Local,vLLM,L.ref,2,Collapsed,Collapsed,--
+L.rtn.w2g128,Llama-3.1-8B RTN W2g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,Collapsed,Collapsed,--
+L.rtn.w3g128,Llama-3.1-8B RTN W3g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,1,Collapsed,--,--
+L.rtn.w4g128,Llama-3.1-8B RTN W4g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-2.48pp (Fail),+0.79pp (Pass),--
+L.rtn.w5g128,Llama-3.1-8B RTN W5g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,+0.39pp (Pass),+0.37pp (Pass),--
+L.rtn.w6g128,Llama-3.1-8B RTN W6g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-0.33pp (Pass),0.00pp (Pass),--
+L.rtn.w8g128,Llama-3.1-8B RTN W8g128,Llama-3.1-8B,Weight-Only Quant.,Local,vLLM,L.ref,2,-0.32pp (Pass),-0.09pp (Pass),--
+Q.gguf.q2_k,Qwen2.5-7B GGUF Q2_K,Qwen2.5-7B,Weight-Only Quant.,Local,llama.cpp,Q.gguf.f16,2,-5.41pp (Fail),-0.60pp (Pass),--
+Q.gguf.q3_k_m,Qwen2.5-7B GGUF Q3_K_M,Qwen2.5-7B,Weight-Only Quant.,Local,llama.cpp,Q.gguf.f16,2,+2.01pp (Pass),+1.11pp (Pass),--
+Q.gguf.q4_k_m,Qwen2.5-7B GGUF Q4_K_M,Qwen2.5-7B,Weight-Only Quant.,Local,llama.cpp,Q.gguf.f16,2,+0.62pp (Pass),+0.60pp (Pass),--
+Q.gguf.q8_0,Qwen2.5-7B GGUF Q8_0,Qwen2.5-7B,Weight-Only Quant.,Local,llama.cpp,Q.gguf.f16,2,+0.15pp (Pass),-0.18pp (Pass),--
+Q.gptq.w4g128.s0,Qwen2.5-7B GPTQ W4g128 (s0),Qwen2.5-7B,Weight-Only Quant.,Local,vLLM,Q.ref,2,+0.66pp (Pass),+0.60pp (Pass),--
+Q.off.awq,Qwen2.5-7B Official AWQ-INT4,Qwen2.5-7B,Weight-Only Quant.,Official,vLLM,Q.ref,2,+1.03pp (Pass),+2.40pp (Pass),--
+Q.off.gptq4,Qwen2.5-7B Official GPTQ-INT4,Qwen2.5-7B,Weight-Only Quant.,Official,vLLM,Q.ref,2,-0.75pp (Pass),+1.99pp (Pass),--
+Q.off.gptq8,Qwen2.5-7B Official GPTQ-INT8,Qwen2.5-7B,Weight-Only Quant.,Official,vLLM,Q.ref,2,-0.04pp (Pass),0.00pp (Pass),--
+Q.prune.wanda50.s0,Qwen2.5-7B Wanda 50%,Qwen2.5-7B,Pruning,Local,vLLM,Q.ref,2,+1.97pp (Pass),+0.18pp (Pass),--
+Q.rtn.w3g128,Qwen2.5-7B RTN W3g128,Qwen2.5-7B,Weight-Only Quant.,Local,vLLM,Q.ref,2,+2.04pp (Pass),+1.11pp (Pass),--
+Q.rtn.w4g128,Qwen2.5-7B RTN W4g128,Qwen2.5-7B,Weight-Only Quant.,Local,vLLM,Q.ref,2,+1.11pp (Pass),+2.45pp (Pass),--
+Q.rtn.w8g128,Qwen2.5-7B RTN W8g128,Qwen2.5-7B,Weight-Only Quant.,Local,vLLM,Q.ref,2,+0.02pp (Pass),-0.05pp (Pass),--

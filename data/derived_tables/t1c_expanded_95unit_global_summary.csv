@@ -1,0 +1,13 @@
+metric,baseline_92_67,expanded_95_69
+clean_2n_group_units,92 (67 accepted),95 (69/69 = 100% accepted)
+AFREE_dominant_share_accepted_v_cal_level,30/67 (44.78%),30/69 (43.48%)
+AFREE_dominant_share_accepted_L_std,35/67 (52.24%),35/69 (50.72%)
+MaxT_95FWER_sig_accepted_cells_v,86/180 (47.78%),88/184 (47.83%)
+MaxT_95FWER_sig_accepted_cells_L_std,106/180 (58.89%),109/184 (59.24%)
+MaxT_higher_order_ge2_share_v,356/464 (76.72%),358/466 (76.82%)
+MaxT_higher_order_ge2_share_L_std,335/471 (71.13%),344/486 (70.78%)
+MC_MCon_SPD_below_perm_null_fixed_v,89/92 (96.74%),91/95 (95.79%)
+MC_MCon_SPD_below_perm_null_fixed_L_std,90/92 (97.83%),93/95 (97.89%)
+split_sample_d_MCAR20_partial_spearman,rho=+0.228 (p=0.0327),rho=+0.2335 (p=0.02591)
+split_sample_d_MCAR35_partial_spearman,rho=+0.270 (p=0.0108),rho=+0.2942 (p=0.004644)
+split_sample_d_MCAR50_partial_spearman,rho=+0.366 (p=0.000454),rho=+0.3293 (p=0.001438)
