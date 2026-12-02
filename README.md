@@ -2,7 +2,7 @@
 
 > **Author / Maintainer:** Lingfeng Zhang (Software Engineering Institute, East China Normal University, `lanford217@gmail.com`)  
 > **Repository:** https://github.com/LingfengZhang98/FairDrift  
-> **Standalone arXiv Preprint:** *Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions* (arXiv preprint forthcoming)  
+> **Standalone arXiv Preprint:** *Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions* — https://arxiv.org/abs/2612.01009 (`arXiv:2612.01009 [cs.LG]`, DOI: https://doi.org/10.48550/arXiv.2612.01009)  
 > **Full 1,225-Array Raw-Logit Archive (314 MB compressed / 355 MB unpacked):** https://doi.org/10.5281/zenodo.24684488
 
 This repository provides the official code, theorem verification suite, verified statistical Single Source of Truth (`verified_stats/ssot.json` [`fairdrift_v5_ssot_1.0`], `data_macros.tex`, 19 core verified CSVs + 1,225-array manifest = 20 CSVs, 92-entry `refs.bib` + `bibliography_audit.json`), self-contained documentation (`docs/`), Pareto **Fairness Regression Card** CLI, and standalone CPU reproduction pipeline for **FairDrift v5** (`Route Ledger`, `Pair Ledger` [code ID `cfhl`], and `Flip-Shapley`).
@@ -83,10 +83,14 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/compute_verified_ssot.py \
 
 ```bibtex
 @misc{fairdrift2026,
-  title  = {Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions},
-  author = {Lingfeng Zhang},
-  year   = {2026},
-  note   = {Code: https://github.com/LingfengZhang98/FairDrift; Raw-Logit Archive: https://doi.org/10.5281/zenodo.24684488}
+  title         = {Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions},
+  author        = {Lingfeng Zhang},
+  year          = {2026},
+  eprint        = {2612.01009},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.01009},
+  note          = {Code: https://github.com/LingfengZhang98/FairDrift; Raw-Logit Archive: https://doi.org/10.5281/zenodo.24684488}
 }
 ```
 
